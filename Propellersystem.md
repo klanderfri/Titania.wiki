@@ -5,20 +5,28 @@ Titanias propelleraxel är en rak axel i rostfritt stål med diametern 25mm och 
 
 ## Cutless-lager
 Hållaren för cutless-lagret är 98mm lång och har diametern 38,0mm.
-Observera att standardstorleken för cutless-lager i handlen är 1.5in, vilket motsvarar 38,1mm. Om du köper en standardstorlek kommer du således behöva slipa ner lagret till rätt storlek för att kunna få in det i hållaren.
-<img src="https://user-images.githubusercontent.com/25903995/233671814-68720b71-b5bf-406f-b7a2-0237eab5cb35.jpg" title="Hållare för cutless-lager." width="448">
+Observera att standardstorleken för cutless-lager i detaljhandeln är 1.5in, vilket motsvarar 38,1mm. Om du köper en standardstorlek kommer du således behöva slipa ner lagret till rätt storlek för att kunna få in det i hållaren.
+
+<img src="https://user-images.githubusercontent.com/25903995/233671814-68720b71-b5bf-406f-b7a2-0237eab5cb35.jpg" title="Hållare för cutless-lager." height="448">
 
 ## Propeller
-Propellern är en foldingpropeller i mässing med 2 blad. Nav-muttern är i brons.
+Propellern är en foldingpropeller i mässing med 2 blad. Nav-muttern är i brons och lossas med en hylsa i storlek MX.
+
+<img src="https://user-images.githubusercontent.com/25903995/233674789-1eda15c3-f271-4634-9e21-890505b11bc3.jpg" title="Nav-muttern monterad i propellern." width="448">
 
 Propellern säkras med M8-stoppskruvar med skålad topp. Följande längder har använts för att säkra propellern:
 * Propellerblad, 16mm innerst och 12mm ytterst
-* Nav-mutter, 2st 10mm, hylsa MX
+* Nav-mutter, 2st 10mm
 
 Stoppskruvarna i sin tur är säkrade med gänglåsning ([Biltema art.nr. 36-30](https://www.biltema.se/bilvard/bilunderhall/skyddstatningsmedel/ganglasning-50-ml-2000031698))<br/>
 För att låsa upp skruvarna behövs en insex-nyckel storlek XX.
 
 Kilen som låser nav mot axel är Xmm x Xmm x XXmm
+
+<img src="https://user-images.githubusercontent.com/25903995/233674602-6f97c58d-2d93-42e8-af60-65cc60488e3a.jpg" title="Kilen bredvid kilskåran i axeln." height="448">
+<img src="https://user-images.githubusercontent.com/25903995/233674614-b95cb617-2a36-49bd-8f26-cb5098a68ef7.jpg" title="Kilen monterad i skåran i axeln." height="448">
+
+Stoppkuddarna som hindrar att bladen slår i propellern vid utfällning är handsvarvade av blå polyteran.
 
 <img src="https://user-images.githubusercontent.com/25903995/233668131-597a90ca-89a4-4c54-bc43-45f5bd333545.jpg" title="Hål för stoppskruvar som låser nav-muttern." width="448">
 <img src="https://user-images.githubusercontent.com/25903995/233668162-49e7b4b8-4da4-4c47-9e42-738a1536057f.jpg" title="Montering av stoppskruvar." width="448">
