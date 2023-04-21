@@ -28,7 +28,6 @@ Kilen som låser nav mot axel är Xmm x Xmm x XXmm
 
 Stoppkuddarna som hindrar att bladen slår i propellern vid utfällning är handsvarvade av blå polyuretan, hårdhet 95A.
 
-<img src="https://user-images.githubusercontent.com/25903995/233668131-597a90ca-89a4-4c54-bc43-45f5bd333545.jpg" title="Hål för stoppskruvar som låser nav-muttern." width="448">
-<img src="https://user-images.githubusercontent.com/25903995/233668162-49e7b4b8-4da4-4c47-9e42-738a1536057f.jpg" title="Montering av stoppskruvar." width="448">
+<img src="https://user-images.githubusercontent.com/25903995/233668131-597a90ca-89a4-4c54-bc43-45f5bd333545.jpg" title="Hål för stoppskruvar som låser nav-muttern." width="448"><img src="https://user-images.githubusercontent.com/25903995/233668162-49e7b4b8-4da4-4c47-9e42-738a1536057f.jpg" title="Montering av stoppskruvar." width="448">
 
 ## Packbox
