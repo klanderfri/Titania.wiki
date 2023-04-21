@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/25903995/233668040-21348269-d90d-49e1-bec0-b539d279dcec.jpg" title="Propellerdelar och axel (minus stoppskruvar)." width="448">
+<img src="https://user-images.githubusercontent.com/25903995/233668040-21348269-d90d-49e1-bec0-b539d279dcec.jpg" title="Propellerdelar och axel (minus stoppskruvar)." width="448"><img src="https://user-images.githubusercontent.com/25903995/233678359-d1ba3c3a-6754-486c-878d-0a055566eb1b.jpg" title="Monterad propeller." width="448">
 
 ## Propelleraxel
 Titanias propelleraxel är en rak axel i rostfritt stål med diametern 25mm och längden XXcm.
@@ -30,3 +30,5 @@ Stoppkuddarna som hindrar att bladen slår i propellern vid utfällning är hand
 
 <img src="https://user-images.githubusercontent.com/25903995/233668131-597a90ca-89a4-4c54-bc43-45f5bd333545.jpg" title="Hål för stoppskruvar som låser nav-muttern." width="448">
 <img src="https://user-images.githubusercontent.com/25903995/233668162-49e7b4b8-4da4-4c47-9e42-738a1536057f.jpg" title="Montering av stoppskruvar." width="448">
+
+## Packbox
