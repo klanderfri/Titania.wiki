@@ -1,5 +1,8 @@
+<img src="https://user-images.githubusercontent.com/25903995/233668040-21348269-d90d-49e1-bec0-b539d279dcec.jpg" title="Propellerdelar och axel (minus stoppskruvar)." width="448">
+
 ## Propelleraxel
 Titanias propelleraxel är en rak axel i rostfritt stål med diametern 25mm.
+
 
 ## Cutless-lager
 Hållaren för cutless-lagret är 98mm lång och har diametern 38,0mm.
@@ -11,3 +14,5 @@ Propellern säkras med M8-stoppskruvar med skålad topp. Följande längder har 
 * Propellerblad, 16mm innerst och 12mm ytterst
 * Nav-mutter, 2st 10mm
 Stoppskruvarna i sin tur är säkrade med gänglåsning ([Biltema art.nr. 36-30](https://www.biltema.se/bilvard/bilunderhall/skyddstatningsmedel/ganglasning-50-ml-2000031698))
+<img src="https://user-images.githubusercontent.com/25903995/233668131-597a90ca-89a4-4c54-bc43-45f5bd333545.jpg" title="Hål för stoppskruvar som låser nav-muttern." width="448">
+<img src="https://user-images.githubusercontent.com/25903995/233668162-49e7b4b8-4da4-4c47-9e42-738a1536057f.jpg" title="Montering av stoppskruvar." width="448">
