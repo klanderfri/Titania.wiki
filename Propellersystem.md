@@ -16,9 +16,9 @@ Propellern är en foldingpropeller i mässing med 2 blad. Nav-muttern är i bron
 
 <img src="https://user-images.githubusercontent.com/25903995/233674789-1eda15c3-f271-4634-9e21-890505b11bc3.jpg" title="Nav-muttern monterad i propellern." width="448">
 
-Propellern säkras med M8-stoppskruvar med skålad topp. Följande längder har använts för att säkra propellern:
-* Propellerblad, 16mm innerst och 12mm ytterst
-* Nav-mutter, 2st 10mm
+Propellern säkras med stoppskruvar (SK6SS M8x10 A4 DIN 916 / ISO 4029 syrafast, skålad topp). Följande längder har använts för att säkra propellern:
+* Propellerblad, 16mm innerst ([FastPro.se art.nr. 1160801610](https://fastpro.se/produkter/gangstang-vagnsbult-stoppskruv-oglebult-u-bult-pinnskruv/sk6ss-din-916-a4-syrafast-stoppskruv-skalad)) och 12mm ytterst ([FastPro.se art.nr. 1160801210](https://fastpro.se/produkter/gangstang-vagnsbult-stoppskruv-oglebult-u-bult-pinnskruv/sk6ss-din-916-a4-syrafast-stoppskruv-skalad))
+* Nav-mutter, 2st 10mm ([FastPro.se art.nr. 1160801010](https://fastpro.se/produkter/gangstang-vagnsbult-stoppskruv-oglebult-u-bult-pinnskruv/sk6ss-din-916-a4-syrafast-stoppskruv-skalad))
 
 Stoppskruvarna i sin tur är säkrade med gänglåsning ([Biltema art.nr. 36-30](https://www.biltema.se/bilvard/bilunderhall/skyddstatningsmedel/ganglasning-50-ml-2000031698))<br/>
 För att låsa upp skruvarna behövs en insex-nyckel storlek XX.
