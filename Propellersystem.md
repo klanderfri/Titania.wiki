@@ -7,6 +7,8 @@ Titanias propelleraxel är en rak axel i rostfritt stål med diametern 25mm och 
 Hållaren för cutless-lagret är 98mm lång och har diametern 38,0mm.
 Observera att standardstorleken för cutless-lager i detaljhandeln är 1.5in, vilket motsvarar 38,1mm. Om du köper en standardstorlek kommer du således behöva slipa ner lagret till rätt storlek för att kunna få in det i hållaren.
 
+Lagret ([Hjertmans art.nr. 7757-2538](https://www.hjertmans.se/produkter/motor-tillbehor/propelleraxlar/propelleraxellager/propellerlager-25-381mm)) är säkrat med tre medgående linjer med stål-epoxy ([Biltema art.nr. 36-2376](https://www.biltema.se/bygg/kemikalier/epoxilim/stal-epoxy-tvakomponents-2000048504)) utmord med finger. Lagret är avsågat med ca 17mm pga misslyckat monteringsförsök.
+
 <img src="https://user-images.githubusercontent.com/25903995/233671814-68720b71-b5bf-406f-b7a2-0237eab5cb35.jpg" title="Hållare för cutless-lager." height="448">
 
 ## Propeller
