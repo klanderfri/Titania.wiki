@@ -11,4 +11,4 @@ Djupgående: ca 1,8 meter
 
 <img src="https://user-images.githubusercontent.com/25903995/233809089-456479ab-f27c-421d-a7c8-cbda72f6b713.jpg" title="Titania vid Roslagsbåtar sommaren 2022 - Aktervy" height="448">
 
-<img src="https://user-images.githubusercontent.com/25903995/233810314-0fba4750-ed09-46e3-9a4a-4bd605f2e285.jpg" title="" width="448">
+<img src="https://user-images.githubusercontent.com/25903995/233810314-0fba4750-ed09-46e3-9a4a-4bd605f2e285.jpg" title="Titania i viken norr om Storön/Bockholmen sommaren 2022 (ca 59°25'27.49&quot;N 18°35'7.07&quot;O)" width="448">
