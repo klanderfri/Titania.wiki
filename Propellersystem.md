@@ -39,3 +39,8 @@ Packboxen är en oljesmord ([Biltema art.nr. 36-319](https://www.biltema.se/bat/
 * 2 radialtätningar mellan packboxens olja och sjösvattnet (AS 25x35x6 NBR) mot båtens insida ([kullagret.com art.nr. R.AS25356](https://www.kullagret.com/product/as-25x35x6-radialtatning))
 
 Samtliga fjädrar i radialtätningarna har bytts mot rostfria dito ([kullagret.com art.nr. RF.25](https://www.kullagret.com/product/mm-rostfri-fjader-7))
+
+<img src="https://user-images.githubusercontent.com/25903995/235182686-919e580b-f3f7-4720-8f9a-2070be2491dc.jpg" title="Sprängskiss/-bild över packboxens komponenter (oljenippeln saknas i bild)." width="448"><img src="https://user-images.githubusercontent.com/25903995/235182847-54b78ac9-3bc4-469e-a041-ad60fe9b003b.jpg" title="Närbild på packboxens sjösida med bronsbussning och packningar monterade." height="448">
+
+https://user-images.githubusercontent.com/25903995/235187479-7624a38f-4b3f-4dc2-9fdc-3c6947e6a8ef.mp4
+
