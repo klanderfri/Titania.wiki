@@ -2,6 +2,8 @@ Titanias motor är en Yanmar 2GM med ett Kanzaki KM2-A-backslag.
 
 <img src="https://user-images.githubusercontent.com/25903995/235639822-4eef6afb-c537-47ff-a272-11807c3f55d7.jpg" title="Informationsplackett på motorn." width="448">
 <img src="https://user-images.githubusercontent.com/25903995/235639764-21b4a016-d831-4d83-9eee-749baaec98b6.jpg" title="Informationsplackett på backslaget." width="448">
+<img src="https://github.com/klanderfri/Titania/assets/25903995/83e57b8d-ab49-4eb2-9b01-bf7494aff866" title="Informationsplackett på oljepumpen." width="448">
+<img src="https://github.com/klanderfri/Titania/assets/25903995/deb277ef-2590-4535-950e-8146dbd47a72" title="Exportdekal på motorhusets baksida." width="448">
 
 ## Kylsystem ##
 Impellerhuset sitter nere till vänster på motorns framsida. Locket sitter på insidan, mot motorn till, så för att byta impeller behöver man lossa hela impellerhuset, se nedan.
