@@ -2,3 +2,16 @@ Titanias motor är en Yanmar 2GM med ett Kanzaki KM2-A-backslag.
 
 <img src="https://user-images.githubusercontent.com/25903995/235639822-4eef6afb-c537-47ff-a272-11807c3f55d7.jpg" title="Informationsplackett på motorn." width="448">
 <img src="https://user-images.githubusercontent.com/25903995/235639764-21b4a016-d831-4d83-9eee-749baaec98b6.jpg" title="Informationsplackett på backslaget." width="448">
+
+## Kylsystem ##
+Impellerhuset sitter nere till vänster på motorns framsida. Locket sitter på insidan, mot motorn till, så för att byta impeller behöver man lossa hela impellerhuset, se nedan.
+### Byte av impeller ###
+1. Stäng genomföringen i aktre babordshytten.
+2. Lokalisera kopparrörsskarven mellan slangen från impellerhuset och slangen från genomföringen.
+3. Koppla loss skarven.
+4. Från impellerhuset går det en svart slang till kyllimpan framför motorn. Koppla loss slangen i änden i kyllimpan.
+5. Impellerhuset är fastsatt i en platt som i sin tur sitter fast i motorn med två decimeterlånga skruvar. Lossa dom.
+6. Impellern drivs av ett hjul som är kopplat till motoraxeln med en rem. Vrid impellerhuset så att du får loss hjulet från remmen.
+7. Utför bytet av impellern.
+
+Utför stegen ovan i omvänd ordning för att återmotera impellerhuset till motorn.
