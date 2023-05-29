@@ -12,7 +12,9 @@ Impellerhuset sitter nere till vänster på motorns framsida. Locket sitter på 
 2. Lokalisera kopparrörsskarven mellan slangen från impellerhuset och slangen från genomföringen.
 3. Koppla loss skarven.
 4. Från impellerhuset går det en svart slang till kyllimpan framför motorn. Koppla loss slangen i änden i kyllimpan.
-5. Impellerhuset är fastsatt i en platt som i sin tur sitter fast i motorn med två decimeterlånga skruvar. Lossa dom.
+5. Impellerhuset är fastsatt i en platta som i sin tur sitter fast i motorn med två decimeterlånga skruvar. Lossa dom.
+<img src="https://github.com/klanderfri/Titania/assets/25903995/5f76eff4-5a56-4003-ba2d-5c845a017f2a" title="Skruvar som fäster impellerhuset med motorn (steg 5)." width="448">
+
 6. Impellern drivs av ett hjul som är kopplat till motoraxeln med en rem. Vrid impellerhuset så att du får loss hjulet från remmen.
 7. Utför bytet av impellern.
 
