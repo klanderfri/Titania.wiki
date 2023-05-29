@@ -1,8 +1,8 @@
 Titanias motor är en Yanmar 2GM med ett Kanzaki KM2-A-backslag.
 
 ## Manualer ##
-[Yanmar_1GM-10L_2GM-F-L_3GM-D-F-L_3HM-F-L.pdf](https://github.com/klanderfri/Titania/files/11592650/Yanmar_1GM-10L_2GM-F-L_3GM-D-F-L_3HM-F-L.pdf) (motor)
-[7990-16_martec_yanmar2gm_manual.pdf](https://github.com/klanderfri/Titania/files/11592645/7990-16_martec_yanmar2gm_manual.pdf) (kylsystem)
+* [Yanmar_1GM-10L_2GM-F-L_3GM-D-F-L_3HM-F-L.pdf](https://github.com/klanderfri/Titania/files/11592650/Yanmar_1GM-10L_2GM-F-L_3GM-D-F-L_3HM-F-L.pdf) (motor)
+* [7990-16_martec_yanmar2gm_manual.pdf](https://github.com/klanderfri/Titania/files/11592645/7990-16_martec_yanmar2gm_manual.pdf) (kylsystem)
 
 ## Motor-placketter ##
 <img src="https://user-images.githubusercontent.com/25903995/235639822-4eef6afb-c537-47ff-a272-11807c3f55d7.jpg" title="Informationsplackett på motorn." width="448">
