@@ -12,3 +12,6 @@ Utöver detta har förberedelser för lyft av motor påbörjats. Backslaget rasa
 
 ## Sjösättning 2023-04-22
 Sjösättningen gick bra i stort. En incident inträffade. När slingen skulle läggas under akter tappade kollegan slinget som la sig under propeller samtidigt som kranföraren lyfte slinget. Jag uppskattar att slinget lyfte ca 5cm i propeller. Ingen utförlig inspektion gjordes. Den kortare inspektionen som hann göras innan sjösättningen fortsatte indikerade att endast elastisk böjning skett. Propelleraxeln snurrar fortfarande utan märkbart bekymmer, friktion eller hugg. Utförligare inspektion bör utföras efter upptagning i höst.
+
+## Motorunderhåll 2023-05-28
+Bytt [oljefilter](https://www.biltema.se/bil---mc/bilreservdelar/filter/oljefilter/oljefilter-2000027205) och olja. Monterat ny impeller. Impellerhuset saknar 1 skruv (sexkantskruv, M4, 8mm lång, hålet är 10mm djupt) som jag för tillfället ersatt med en spårskruv. Byte mot korrekt sexkantskruv är lämpligt till nästa impellerbyte. Har också bytt slangarna kopplade till impellerhuset, samt införskaffat nytt kopparrör (i diameter som passar de nya slangarna) för skarvning mellan slangen till genomföringen och slangen till impellerhuset.
