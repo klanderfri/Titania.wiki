@@ -19,3 +19,11 @@ Impellerhuset sitter nere till vänster på motorns framsida. Locket sitter på 
 7. Utför bytet av impellern.
 
 Utför stegen ovan i omvänd ordning för att återmotera impellerhuset till motorn.
+
+## Remmar ##
+Kraftöverföring mellan motor, generator och impellerhus sker med två remmar av typerna
+* [13AX 0760 Ref. AX29 730 LI](https://www.remlagret.se/products/ax29-tandad-klassisk-kilrem-optibelt-super-tx-m-s-13x730-li) (motor till generator)
+* [X Z 16 10 x 410 LI](https://www.remlagret.se/products/z-16-klassisk-kilrem-10x410-li-swr) (motor till impellerhus)
+
+<img src="https://github.com/klanderfri/Titania/assets/25903995/2168f148-183e-44b2-b4a7-a1f1652f88dd" title="Rem för kraftöverföring mellan motor och generator." width="448">
+<img src="https://github.com/klanderfri/Titania/assets/25903995/866e5f8b-f7d8-4ca7-bbf9-f0d0e1268070" title="Rem för kraftöverföring mellan motor och impellerhus." width="448">
