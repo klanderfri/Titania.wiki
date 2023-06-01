@@ -1,1 +1,2 @@
 * [https://www.albacombi.com/](https://www.albacombi.com/) - För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler
+* [https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/](https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/) och [https://shop.openmarine.net/](https://shop.openmarine.net/) - För installation av AIS.
