@@ -1,0 +1,1 @@
+* [https://www.albacombi.com/](https://www.albacombi.com/) - För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler
