@@ -16,4 +16,4 @@ Sjösättningen gick bra i stort. En incident inträffade. När slingen skulle l
 ## Motorunderhåll 2023-05-28
 Bytt [oljefilter](https://www.biltema.se/bil---mc/bilreservdelar/filter/oljefilter/oljefilter-2000027205) och olja. Monterat ny impeller. Impellerhuset saknar 1 skruv (sexkantskruv, M4, 8mm lång, hålet är 10mm djupt) som jag för tillfället ersatt med en spårskruv. Byte mot korrekt sexkantskruv är lämpligt till nästa impellerbyte. Har också bytt slangarna kopplade till impellerhuset, samt införskaffat nytt kopparrör (i diameter som passar de nya slangarna) för skarvning mellan slangen till genomföringen och slangen till impellerhuset.
 
-Har även färdigställt bottenplattan för motorn. Den är nu ommålad med två lager vit top-coat så att oljeläckage ska synas tydligare. Monterade också de [nya motorfästena](https://ellebogen.com/en/engine-mount-kit-75-100/).
+Har även färdigställt bottenplattan för motorn. Den är nu ommålad med två lager vit top-coat så att oljeläckage ska synas tydligare. Monterade också de [nya motorfästena](https://ellebogen.com/en/engine-mount-kit-75-100/) från Ellebogen.
