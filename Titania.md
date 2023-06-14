@@ -13,3 +13,10 @@ Vikt (vid sjösättning): 5,5 ton
 <img src="https://user-images.githubusercontent.com/25903995/233809089-456479ab-f27c-421d-a7c8-cbda72f6b713.jpg" title="Titania vid Roslagsbåtar sommaren 2022 - Aktervy" height="448">
 
 <img src="https://user-images.githubusercontent.com/25903995/233810314-0fba4750-ed09-46e3-9a4a-4bd605f2e285.jpg" title="Titania i viken norr om Storön/Bockholmen sommaren 2022 (ca 59°25'27.49&quot;N 18°35'7.07&quot;O)" width="448">
+
+## Foton av [@Cederb](https://github.com/Cederb)
+<img src="https://github.com/klanderfri/Titania/assets/25903995/9bb6b781-5ff1-43ab-9f78-551712ba3c3d" title="Titania vid Roslagsbåtar sommaren 2022 - Aktervy" width="448">
+
+<img src="https://github.com/klanderfri/Titania/assets/25903995/9e0a6b8b-9482-4c26-88cc-e7bd6a56f245" title="Titania i Sprickopp på Lilla Nassa sommaren 2022 (ca 59°23'48.87&quot;N 19°11'38.14&quot;O)" width="448">
+
+<img src="https://github.com/klanderfri/Titania/assets/25903995/bb13e3b2-f05f-4072-b2c9-c0567f3e94cd" title="Titania i södra halvan av Skärvassa sommaren 2022 (ca 59°12'16.60&quot;N 18°42'41.05&quot;E)" width="448">
