@@ -2,3 +2,4 @@
 * [https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/](https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/) och [https://shop.openmarine.net/](https://shop.openmarine.net/) - För installation av AIS.
 * [https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html](https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html) - Vridkoppling motor-propelleraxel.
 * [https://openplotter.readthedocs.io/en/latest/macarthur/macarthur_app.html#macarthur](https://openplotter.readthedocs.io/en/latest/macarthur/macarthur_app.html#macarthur) - Inkoppling elektronik till Raspberry Pi.
+* [https://jefa.dk/products/roller-bearings/5t000/](https://jefa.dk/products/roller-bearings/5t000/) - (5T030-5T045) Toplager för rodret
