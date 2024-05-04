@@ -1,4 +1,4 @@
-Titanias motor är en Yanmar 2GM med ett Kanzaki KM2-A-backslag.
+Titanias motor är en Yanmar 2GM med ett Kanzaki KM2-A-backslag. Till motorn finns en (i alterstuven placerad) dieseltank på 35 liter.
 
 ## Manualer ##
 * [Yanmar_1GM-10L_2GM-F-L_3GM-D-F-L_3HM-F-L.pdf](https://github.com/klanderfri/Titania/files/11592668/Yanmar_1GM-10L_2GM-F-L_3GM-D-F-L_3HM-F-L.pdf) (motor)
