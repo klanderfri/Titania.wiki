@@ -32,3 +32,10 @@ Kraftöverföring mellan motor, generator och impellerhus sker med två remmar a
 
 <img src="https://github.com/klanderfri/Titania/assets/25903995/2168f148-183e-44b2-b4a7-a1f1652f88dd" title="Rem för kraftöverföring mellan motor och generator." width="448">
 <img src="https://github.com/klanderfri/Titania/assets/25903995/866e5f8b-f7d8-4ca7-bbf9-f0d0e1268070" title="Rem för kraftöverföring mellan motor och impellerhus." width="448">
+
+## Grovbränslefilter
+Grovbränslefiltret hålls ihop med en skruv av typen 1/4"-20 UNC. Med Volvo Pentas filter behöver skruven vara 89mm lång (udda mått pga konvertering från inch).
+![20240325_193439](https://github.com/klanderfri/Titania/assets/25903995/98bdfaed-1a16-4dac-a028-0f1d6839f75e)
+![20240325_193419] - Alla delar till filtret såsom det var vid båtköp.
+(https://github.com/klanderfri/Titania/assets/25903995/9b3c65ff-ce77-4df3-9e90-cb4bb4eadf28)
+![20230427_183626](https://github.com/klanderfri/Titania/assets/25903995/db1e8c49-c983-4ed5-9ff1-03d8555c5c2c) - Filtret såsom monterat vid båtköp.
