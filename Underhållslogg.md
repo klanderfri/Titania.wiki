@@ -21,3 +21,7 @@ Har även färdigställt bottenplattan för motorn. Den är nu ommålad med två
 ## Mastsättning 2023-06-21
 Till mastsättningen har utfasning av saxsprintarna i mast och rigg påbörjats. Istället för saxsprintar har nya O-ringar satts dit.
 Vid mastsättningen uppkom svårigheter att fästa vanten in vantskruvarna. De riggbultar som borde ha suttit i vantskruvarna tidigare passade inte. Vantskruvarna var tröga och hade behövts oljas och underhållas. Det gick heller inte att byta ut saxsprintarna i vantskruvarna mot O-ringar då dessa av någon anledning inte gick att trä igenom riggbultarna. Förstagets centering clamp (5961-001) visade sig vara trasig, och vi behövde sätta fast förstaget utan den tillsvidare innan en ersättning kommit.
+
+## Motorunderhåll våren 2024
+Har bytt båda motoranoderna mot nya och gett deras fästen ny gängtejp innan återmontering.
+Har bytt både bränslefilter och grovbränslefilter. För att byta grovbränslefilter behövde jag byta till Volvo Pentas variant, vilken innebar att jag behövde använda en ny (längre) skruv för att återmonterad filtret eftersom VPs filter är högre än den "metallmellandel" som satt som original. Den delen har jag för övrigt plockat bort då den ersätts av VPs filter.
