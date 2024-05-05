@@ -24,4 +24,9 @@ Vid mastsättningen uppkom svårigheter att fästa vanten in vantskruvarna. De r
 
 ## Motorunderhåll våren 2024
 Har bytt båda motoranoderna mot nya och gett deras fästen ny gängtejp innan återmontering.
+
 Har bytt både bränslefilter och grovbränslefilter. För att byta grovbränslefilter behövde jag byta till Volvo Pentas variant, vilken innebar att jag behövde använda en ny (längre) skruv för att återmonterad filtret eftersom VPs filter är högre än den "metallmellandel" som satt som original. Den delen har jag för övrigt plockat bort då den ersätts av VPs filter.
+
+Har monterat ny temperaturgivare för kylvattnet, men inte kopplat in den.
+
+Har dragit ny stoppvajern, och monterat på sittbrunnssidan, men inte kopplat in på motorn.
