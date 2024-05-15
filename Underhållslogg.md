@@ -30,3 +30,6 @@ Har bytt både bränslefilter och grovbränslefilter. För att byta grovbränsle
 Har monterat ny temperaturgivare för kylvattnet, men inte kopplat in den.
 
 Har dragit ny stoppvajern, och monterat på sittbrunnssidan. Ny nippel är ditsatt på vajerns motorsida, men är inte inkopplad på motorn.
+
+## Mastunderhåll våren 2024
+Har dragit nya förtenta kablar till mastens motorlanterna och däckstrålkastare. Två ledare för vardera. Har provkört båda lamporna, och de fungerar. Motorlanternan har dock en glödlampa så den bör framgent bytas till motsvarande LED.
