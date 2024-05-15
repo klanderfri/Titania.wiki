@@ -31,5 +31,10 @@ Har monterat ny temperaturgivare för kylvattnet, men inte kopplat in den.
 
 Har dragit ny stoppvajern, och monterat på sittbrunnssidan. Ny nippel är ditsatt på vajerns motorsida, men är inte inkopplad på motorn.
 
+Har återmonterat backslaget, som jag har renoverat under vintern, på motorn. Backslaget har nya packningar, och har fått ett oljebyte.
+
+Motorn är återmonterad och injusterad mot propelleraxeln. Kopplingsytorna (backslag-propelleraxel) är ihopskruvade, men med insexskruvar med knapphuvud då jag inte fick tag på sexkantsskruvar i rätt längd och diameter. Jag planerar dock att montera [en kardanknut](https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html) nästa vinter så skruvtypen bör inte vara ett problem just nu.
+En reflektion om injustering av motor: När jag läste om injustering så var det flera människor som pratade om det som en exakt vetenskap, men små justeringar av infästningsmuttrar och skrivande på papper för att få rätt. Min erfarenhet är att det inte går att injustera exakt, då motorkuddarna är flexibla (som sig bör) och därmed kan ta upp delar av motorförflyttningen när man justerar infästningsmuttrarna. Således behöver man nöja sig med in injustering som är "close enough". Jag har dock testat att snurra på propelleraxeln för hand, och det går lätt, utan att jag kände något som kärvade.
+
 ## Mastunderhåll våren 2024
 Har dragit nya förtenta kablar till mastens motorlanterna och däckstrålkastare. Två ledare för vardera. Har provkört båda lamporna, och de fungerar. Motorlanternan har dock en glödlampa så den bör framgent bytas till motsvarande LED.
