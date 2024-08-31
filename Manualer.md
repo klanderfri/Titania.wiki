@@ -2,7 +2,7 @@
 För motormanualer, se [Motor - Manualer](https://github.com/klanderfri/Titania/wiki/Motor#manualer).
 
 ## Rigg ##
-[Hunter_35_51108910.pdf](https://github.com/klanderfri/Titania/files/11673139/Hunter_35_51108910.pdf) (rullgenua)
+[Hunter_35_51108910.pdf](https://github.com/klanderfri/Titania/files/11673139/Hunter_35_51108910.pdf) (rullgenua "810 Seafurl LD" från Hood)
 
 ## Autopilot ##
 * [ACU-100 Installation instructions](https://github.com/klanderfri/Titania/files/14131468/Evolution.EV-1.and.ACU.Installation.instructions.87180-6-EN.pdf)
