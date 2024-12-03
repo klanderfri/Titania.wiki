@@ -61,7 +61,7 @@ Filtret såsom monterat vid båtköp:
 * **Nanni N3.30: 29hp** 745mm lång, så ~95mm längre, fötterna på 410mm bredd i stället för 370mm, 221mm djup oljesump till skillnad från 175mm på 2GM).
 * **Solé Diesel Mini-26: 25hp**, 723mm lång, så ~73mm längre, inte bredare, fötterna på 420mm bredd i stället för 370.
 * **Craftsman CM3.27: 27hp**, 724mm lång, så ~74mm längre, fötterna på 430mm bredd i stället för 370mm, tror samma motor som Solé Mini-26 i grunden.
-* **Vetus M3.28, samma motor som CM3.27 och Solé Mini-26
+* **Vetus M3.28**, samma motor som CM3.27 och Solé Mini-26
 * **Solé Diesel Mini-29: 27hp**, 710mm lång, så ~60mm längre, inte bredare, fötterna på 420mm bredd i stället för 370.
 * **Vetus M3.29, 27hp**, 713mm lång, så ~63mm längre, fötterna på 430mm bredd i ställlet för 370mm, samma motor som Solé Mini-29 i grunden.
 * **Solé Diesel Mini-33: 31.4hp**, 731mm lång, så ~81mm längre och 20mm bredare, fötterna sitter på 460mm bredd i stället för 370. Även aningen högre. 
