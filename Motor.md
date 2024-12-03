@@ -47,3 +47,21 @@ Alla delar till filtret såsom det var vid båtköp:
 
 Filtret såsom monterat vid båtköp:
 <img src="https://github.com/klanderfri/Titania/assets/25903995/db1e8c49-c983-4ed5-9ff1-03d8555c5c2c" title="" height="448">
+
+## Motoruppgraderingar
+### Troligen utan ombyggnad av motorkåpan
+* **Yanmar 2GM20: 18hp**, Exakt samma storlek, direkt drop-in
+* **Beta Marine 20: 20hp**, 5mm längre, motorfötter på samma bredd men inte i längsled. Möjligen lite djup oljesump (250mm under motorföttenas topp till skillnad från 175mm på 2GM, men finns med grund oljesump på 182mm)
+* **Nanni N3.21: 19.6hp**, samma bas-motor som Beta Marine 20 och ~samma mått
+* **Beta Marine 25: 25hp**, 27mm längre, motorfötter på samma bredd men inte i längsled. Möjligen lite djup oljesump (223mm under motorfötternas topp till skillnad från 175mm på 2GM, men finns med grund oljesump på 179mm)
+* **Lombardini LDW1003M, 27hp**, fötterna på 410mm bredd i stället för 370, 
+
+### Om man bygger om motorkåpan
+* **Yanmar 3GM30: 27hp**, 722mm lång, så ~72mm längre, man får flytta ett par fötter framåt, men i övrigt drop-in.
+* **Nanni N3.30: 29hp** 745mm lång, så ~95mm längre, fötterna på 410mm bredd i stället för 370mm, 221mm djup oljesump till skillnad från 175mm på 2GM).
+* **Solé Diesel Mini-26: 25hp**, 723mm lång, så ~73mm längre, inte bredare, fötterna på 420mm bredd i stället för 370.
+* **Craftsman CM3.27: 27hp**, 724mm lång, så ~74mm längre, fötterna på 430mm bredd i stället för 370mm, tror samma motor som Solé Mini-26 i grunden.
+* **Vetus M3.28, samma motor som CM3.27 och Solé Mini-26
+* **Solé Diesel Mini-29: 27hp**, 710mm lång, så ~60mm längre, inte bredare, fötterna på 420mm bredd i stället för 370.
+* **Vetus M3.29, 27hp**, 713mm lång, så ~63mm längre, fötterna på 430mm bredd i ställlet för 370mm, samma motor som Solé Mini-29 i grunden.
+* **Solé Diesel Mini-33: 31.4hp**, 731mm lång, så ~81mm längre och 20mm bredare, fötterna sitter på 460mm bredd i stället för 370. Även aningen högre. 
