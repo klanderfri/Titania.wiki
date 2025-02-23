@@ -1,3 +1,5 @@
+Se också: [Titania/Manuals](https://github.com/klanderfri/Titania/tree/main/Manuals)
+
 ## Motor ##
 För motormanualer, se [Motor - Manualer](https://github.com/klanderfri/Titania/wiki/Motor#manualer).
 
