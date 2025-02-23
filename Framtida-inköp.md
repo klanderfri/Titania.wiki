@@ -7,13 +7,17 @@ AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem.
 * https://www.youtube.com/watch?v=PCKWElaCTPg
 * https://openplotter.readthedocs.io/latest/
 
+### MAIANA AIS Transponder
+* https://shop.openmarine.net/home/15-maiana-ais-base-kit.html
+* https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/
+* https://openplotter.readthedocs.io/latest/maiana/maiana_app.html
+
 ### MacArthur HAT
 * https://shop.openmarine.net/home/23-macarthur-hat.html 
 * https://openmarine.net/macarthur-hat
 * https://macarthur-hat-documentation.readthedocs.io/en/latest/
 
 ### dAISy HAT
-* https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/
 * https://shop.openmarine.net/home/14-daisy-hat-ais-receiver.html
 * https://openplotter.readthedocs.io/latest/serial/connectingdAISy.html
 
