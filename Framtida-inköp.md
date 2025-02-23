@@ -1,8 +1,10 @@
-* [https://www.albacombi.com/](https://www.albacombi.com/) - För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler.
-
 ## Vridkoppling för propelleraxel
 Även om det är möjligt att koppla ihop motor och propelleraxel utan några märkbara skevheter så är det omöjligt att få linjeringen helt perfekt. För att undvika felaktiga vridningar till följd av operfekt linjering och motorvibrationer behövs en vridkoppling som tar upp felmarginalerna mellan motor och propelleraxel.
 * https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html
+
+## Digitalisering av motorsensorer
+För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler som kan avläsas av och visas på plotterskärmen.
+* https://www.albacombi.com/
 
 ## AIS
 AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem. Färdiga lösningar finns från de stora tillverkarna, men är ofta dyra. En open-source-lösning är billigare att köpa in och ger större frihet kring användning och konfiguration, men kräver mer arbete för att fungera.
