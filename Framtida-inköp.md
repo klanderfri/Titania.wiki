@@ -1,12 +1,21 @@
 * [https://www.albacombi.com/](https://www.albacombi.com/) - För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler.
 * [https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html](https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html) - Vridkoppling motor-propelleraxel.
-* [https://openplotter.readthedocs.io/en/latest/macarthur/macarthur_app.html#macarthur](https://openplotter.readthedocs.io/en/latest/macarthur/macarthur_app.html#macarthur) - Inkoppling elektronik till Raspberry Pi.
 * [https://jefa.dk/products/roller-bearings/5t000/](https://jefa.dk/products/roller-bearings/5t000/) - (5T030-5T045) Toplager för rodret
 
 ## AIS
 AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem. Färdiga lösningar finns från de stora tillverkarna, men är ofta dyra. En open-source-lösning är billigare att köpa in och ger större frihet kring användning och konfiguration, men kräver mer arbete för att fungera.
+* https://www.youtube.com/watch?v=PCKWElaCTPg
+* https://openplotter.readthedocs.io/latest/
+
+### MacArthur HAT
+* https://shop.openmarine.net/home/23-macarthur-hat.html 
+* https://openmarine.net/macarthur-hat
+* https://macarthur-hat-documentation.readthedocs.io/en/latest/
+
+### dAISy HAT
 * https://open-boat-projects.org/en/diy-ais-klasse-b-empfaenger-sende/
-* https://shop.openmarine.net/
+* https://shop.openmarine.net/home/14-daisy-hat-ais-receiver.html
+* https://openplotter.readthedocs.io/latest/serial/connectingdAISy.html
 
 ## Reservkraftsbrytare
 En reservkraftsbrytare behövs för att skifta mellan landström och inverter-ström när eluttagen ska matas. Brytaren behöver ha två stabila lägen (ett för landström, ett för inverter) samt ett off-läge. Läget för invertern behöver ha 3 poler (nolla, fas, samt slutning av fjärraktivering av invertern så den kör igång när inverter-läget aktiveras) medan läget för landström behöver minst 2 (nolla och fas).
