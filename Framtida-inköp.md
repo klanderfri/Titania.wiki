@@ -1,6 +1,5 @@
 * [https://www.albacombi.com/](https://www.albacombi.com/) - För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler.
 * [https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html](https://www.centerline.se/axelsystem/kopplingar/rd/rd-flexibel-koppling-typ-2-for-100-mm-yanmar-flans.html) - Vridkoppling motor-propelleraxel.
-* [https://jefa.dk/products/roller-bearings/5t000/](https://jefa.dk/products/roller-bearings/5t000/) - (5T030-5T045) Toplager för rodret
 
 ## AIS
 AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem. Färdiga lösningar finns från de stora tillverkarna, men är ofta dyra. En open-source-lösning är billigare att köpa in och ger större frihet kring användning och konfiguration, men kräver mer arbete för att fungera.
