@@ -38,3 +38,6 @@ En reflektion om injustering av motor: När jag läste om injustering så var de
 
 ## Mastunderhåll våren 2024
 Har dragit nya förtenta kablar till mastens motorlanterna och däckstrålkastare. Två ledare för vardera. Har provkört båda lamporna, och de fungerar. Motorlanternan har dock en glödlampa så den bör framgent bytas till motsvarande LED.
+
+## Underhåll våren 2025
+Har installerat nya eluttag, i akterhytten, på landströmsystemet.
