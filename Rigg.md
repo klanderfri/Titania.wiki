@@ -12,3 +12,12 @@ Eftersträvad längd är 33-34 cm.
 🟢⚪: 29,0 cm
 
 Om en vantskruv har en för kort längd följer på det att motsvarande vant-vajer behöver kortas ner så att vantskruven kan spänna vantvajern med kraft på den önskade (längre) längden.
+
+<img alt="20240915_152902" src="https://github.com/user-attachments/assets/1ee42b44-b215-481e-a1dd-73302c50aaa9" width="300" />
+<img alt="20240915_152924" src="https://github.com/user-attachments/assets/32e4c4b1-fe3f-467f-9253-f9d23c5bec06" width="300" />
+<img alt="20240915_152954" src="https://github.com/user-attachments/assets/1e29beb4-c628-443b-90c1-67e6b3eef488" width="300" />
+<img alt="20240915_153047" src="https://github.com/user-attachments/assets/33b20ba0-a499-467e-8b02-2e2df1fa92a9" width="300" />
+<img alt="20240915_153100" src="https://github.com/user-attachments/assets/9892267f-0e40-45d6-ac47-b15b17c40a75" width="300" />
+<img alt="20240915_153108" src="https://github.com/user-attachments/assets/a6bb1835-e9dd-4de9-95d7-281834a5417b" width="300" />
+<img alt="20240915_153214" src="https://github.com/user-attachments/assets/d19f708c-be02-4344-933e-562746860a55" width="300" />
+<img alt="20240915_153302" src="https://github.com/user-attachments/assets/d323d0c2-9c03-4502-aaa5-dae0df7ea33c" width="300" />
