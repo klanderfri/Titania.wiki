@@ -1,3 +1,4 @@
+## Area
 TLDR: Titania har knappt **30 kvm bottenarea**.
 
 Inför bottenmålning mätte jag upp hur mycket bottenarea Titania har. Den uppmätta ytan är (totalt) 24,8 kvm.
