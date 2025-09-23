@@ -39,6 +39,14 @@ _Slipad yta med bottenbeväxtning runtom._<br />
 Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september.  
 Det andra lagret var färdigmålat runt klockan 15:40 söndagen den 21e september.
 
+### Gammal skrovskada
+Sommaren 2022 gick jag i Paradiset i Stockholms skärgård på en klippa vid tilläggning. Det orsakade en kross-skada i skrovet i fören strax under vattenlinjen. Ingen vatteninträngning skedde. Jag lagade skadan med polyester och gelcoat. Den lagningen blev inte helt jämn, då jag inte lyckades slipa ner den eftersom vanligt slippapper sätter igen. När vi nu hade tillgång till slipmaskin med slipnät slipade jag ner lagningen så att vi sedan kunde måla över den med primer och Hempaspeed.
+
+<img src="https://github.com/user-attachments/assets/8a0f7418-f854-4510-af6a-d1245f842f3c" alt="20250920_162129" width="400" />
+<img src="https://github.com/user-attachments/assets/b4cece37-3f8e-4fdb-8b85-3fd07989c4a1" alt="20250920_162132" width="400" /><br />
+
+_Lagningen efter slipning och tvätt._<br />
+
 ### Färgåtgång
 För conversion primern kunde vi med 2,5 liter färg måla ett helt lager och nästan ett helt lager till. Vi uppskattar grovt att vi målat 1,5 lager, och då spillde vi båda ut färg under målningen.  
 För Hempaspeed:en kunde vi med 2,5 liter måla precis 1 lager. Vi använde all färg utan att spilla. Jag tror inte att vi hade vunnit något på att köpa mer färg per lager.
