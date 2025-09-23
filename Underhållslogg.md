@@ -50,5 +50,5 @@ Toaletten | 1 uttag | på främre skottet | ihopkopplat med uttaget på navborde
 Salongen | 2 uttag | ett på vardera sida på främre skottet | ihopkopplade med uttagen i förhytten 
 Förhytten | 2 uttag | ett på vardera garderob | ihopkopplade med uttagen i salongen 
 
-## Under håll hösten 2025
+## Underhåll hösten 2025
 Har bottenmålat med Hempaspeed TF, se [_Bottenmålning hösten 2025_](https://github.com/klanderfri/Titania/wiki/Bottenskrov#bottenm%C3%A5lning-h%C3%B6sten-2025).
