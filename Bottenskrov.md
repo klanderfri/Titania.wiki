@@ -27,13 +27,14 @@ Därför beslutade jag mig för att bottenmåla Titania med en färg som ska var
 _Närbild på slipområde på kölen._<br />
 <br />
 <img src="https://github.com/user-attachments/assets/a7b4540b-b18a-4e8a-9f80-83955859076b" alt="20250823_170821" width="400" /><br />
-_Slipad yta med bottenbeväxtning runtom._<br />
+_Slipad yta med brun bottenbeväxtning runtom._<br />
 
 **Steg 2** tvättade vi av hela botten med Biltemas båtschampoo ([säkerhetsblad](https://github.com/user-attachments/files/22501324/Biltema-Batschampoo-30564-Sakerhetsdatablad.pdf), [innehåll](https://github.com/user-attachments/files/22501328/Biltema-Batschampoo-30564-Ingredienser.pdf)).
 
 **Steg 3** upprepade vi processen, fast med [Hempels Pre-Clean](https://github.com/user-attachments/files/22501348/hempel-preclean-produktdatablad.pdf).
 
 **Steg 4** målade vi botten med [Hempels Conversion Primer](https://github.com/user-attachments/files/22501283/Datablad_Hempel_Conversions_Primer-SE.pdf) i 1 lager. Detta lager var vi klara med runt klockan 20:30 lördagen den 20e september.
+
 <img src="https://github.com/user-attachments/assets/1b225053-8bb4-4cfd-b7ce-709d6a86347c" alt="20250920_203431" width="400" /><br />
 _Titania efter applicerad conversion primer._
 
@@ -64,7 +65,7 @@ För Hempaspeed:en kunde vi med 2,5 liter måla precis 1 lager. Vi använde all 
 ### Problem under målningen
 När vi var klara med conversion primer:n var klockan så sent slagen att vi var tvungna att fortsätta i mörkret med två kraftiga byggstrålkastare. Dessa lös upp skrovet såpass väl att skrovet, som nu var ljust rosa till färgen, drog till sig flertalet myggor och andra insekter. Eftersom primern har ett övermålningsfönster på 30-60 minuter, och färgen redan var torr till följd av det torra vädret (regnskurarna under helgen till trots), så kunde vi inte vänta med första lagret Hempaspeed. Det finns därför ett flertal knottror i bottenskrovet till följd av insekter som målats in i färgen.
 
-Tidigare bottenmålningar från innan jag köpte Titania har lämnat 7 kvadrater om ca 15*15cm fördelade i 5 grupper. Färgen på dessa är okänd (liksom all övrig bottenfärg) men verkar lösa sig med conversion primer:n och Hempaspeed:en. Vi kunde i varierande grad se var dessa fläckar fanns efter att ha målat primer och första lagret Hempaspeed.
+Tidigare bottenmålningar från innan jag köpte Titania har lämnat 7 kvadrater om ca 15*15cm fördelade i 5 grupper. Färgkemin på dessa är okänd (liksom med all övrig bottenfärg) och verkar lösa sig med conversion primer:n och Hempaspeed:en. Vi kunde i varierande grad se var dessa fläckar fanns efter att ha målat primer och första lagret Hempaspeed.
 
 <img src="https://github.com/user-attachments/assets/9623525d-73a3-4b50-bf70-acf28b776acc" alt="20250916_192136" width="400" />
 <img src="https://github.com/user-attachments/assets/b9d349ea-543f-4e8a-b955-12e1f1937b6d" alt="20250916_192127" width="400" /><br />
