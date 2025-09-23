@@ -30,3 +30,5 @@ Det finns två länspumpar på Titania.
 * En gul som följde med i köpet och som varken fungerar eller är inkopplad.
 * [Biltema-länspump - manual](https://github.com/user-attachments/files/22503383/Biltema-lanspump-259739-Manual.pdf)
 
+## Säkerhet ##
+* [rescueME PLB1 - användarmanual](https://github.com/user-attachments/files/22503674/rescueME-PLB1-user_manual.pdf) (PLB som sitter i skepparflytvästen)
