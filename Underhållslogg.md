@@ -41,9 +41,11 @@ Har dragit nya förtenta kablar till mastens motorlanterna och däckstrålkastar
 
 ## Underhåll våren 2025
 Har installerat nya eluttag på landströmsystemet.
-* Akterhytten, 3 uttag, vid huvudändan, bedvid dörren, på garderoben.
-* Pentry, 2 uttag, på väggen bakom trappan i nedgången, på aktre skottet.
-* Navbordet, 1 uttag, på aktre skottet (ihopkopplat med uttaget på toaletten).
-* Toaletten, 1 uttag, på främre skottet (ihopkopplat med uttaget på navbordet).
-* Salongen, 2 uttag, ett på vardera sida på främre skottet (ihopkopplade med uttagen i förhytten).
-* Förhytten, 2 uttag, ett på vardera garderob (ihopkopplade med uttagen i salongen).
+Grupp | Antal | Platser | Notering 
+--- | --- | --- | --- 
+Akterhytten | 3 uttag | vid huvudändan, bedvid dörren, på garderoben | 
+Pentry | 2 uttag | på väggen bakom nedgången, på aktre skottet | 
+Navbordet | 1 uttag | på aktre skottet | ihopkopplat med uttaget på toaletten 
+Toaletten | 1 uttag | på främre skottet | ihopkopplat med uttaget på navbordet 
+Salongen | 2 uttag | ett på vardera sida på främre skottet | ihopkopplade med uttagen i förhytten 
+Förhytten | 2 uttag | ett på vardera garderob | ihopkopplade med uttagen i salongen 
