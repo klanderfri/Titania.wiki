@@ -42,12 +42,10 @@ När vi var klara med conversion primer:n var klockan så sent slagen att vi var
 
 Tidigare bottenmålningar från innan jag köpte Titania har lämnat 7 kvadrater om ca 15*15cm fördelade i 5 grupper. Färgen på dessa är okänd (liksom all övrig bottenfärg) men verkar lösa sig med conversion primer:n och Hempaspeed:en. Vi kunde i varierande grad se var dessa fläckar fanns efter att ha målat primer och första lagret Hempaspeed.
 
-<img src="https://github.com/user-attachments/assets/9623525d-73a3-4b50-bf70-acf28b776acc" alt="20250916_192136" width="400" /><br />
-Gamla färgpatchen (akter styrbord) syns ligga under stöttan.  
-
+<img src="https://github.com/user-attachments/assets/9623525d-73a3-4b50-bf70-acf28b776acc" alt="20250916_192136" width="400" />
 <img src="https://github.com/user-attachments/assets/b9d349ea-543f-4e8a-b955-12e1f1937b6d" alt="20250916_192127" width="400" /><br />
-Gamla färgpatchen (akter barbord) syns ligga under snett nedanför, för om stöttan.  
-
+En gamla färgpatchen (akter barbord) syns ligga under stöttan, medan dess tvilling (akter styrbord) syns ligga snett nedanför, för om stöttan.<br />
+<br />
 <img src="https://github.com/user-attachments/assets/55e08db5-c9a2-46d7-9dad-c991c5609bb1" alt="20250914_165411" width="400" />
 <img src="https://github.com/user-attachments/assets/75f424cf-064c-45b7-b0eb-f020c48488bd" alt="20250916_192058" width="400" /><br />
 Gamla färgpatcher finns också för centerbord, för barbord, och för styrbord.
