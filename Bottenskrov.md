@@ -16,3 +16,29 @@ Därefter får man ta till följande marginaler:
 * 3 cm runt kanten på rodret: 0,1 kvm
 
 24,8 + 0,5 * 2 + 2,2 + 0,1 = **28,2 kvm**
+
+## Bottenmålning hösten 2025
+Titania har tidigare varit målad med en okänd bottenfärg. När hon har legat i Roxen har bottenbeväxningen fäst sig, och även om merparten gått att skölja bort med högtryckstvätt har en brun hinna blivit kvar. Denna går att skrubba bort med nylonslippapper, men att skölja bort allt vore att föredra.  
+Därför beslutade jag mig för att bottenmåla Titania med en färg som ska vara svårare för undervattens-flora och -fauna att fästa sig på.
+
+Steg 1 var att slipa ner hela bottenarean. Detta gjorde jag med slipmaskin och nätslippapper av kornstorleken P150.
+
+Steg 2 tvättade vi av hela botten med Biltemas båtschampoo ([säkerhetsblad](https://github.com/user-attachments/files/22501324/Biltema-Batschampoo-30564-Sakerhetsdatablad.pdf), [innehåll](https://github.com/user-attachments/files/22501328/Biltema-Batschampoo-30564-Ingredienser.pdf)).
+
+Steg 3 upprepade vi processen, fast med [Hempels Pre-Clean](https://github.com/user-attachments/files/22501348/hempel-preclean-produktdatablad.pdf).
+
+Steg 4 målade vi botten med [Hempels Conversion Primer](https://github.com/user-attachments/files/22501283/Datablad_Hempel_Conversions_Primer-SE.pdf) i 1 lager. Detta lager var vi klara med runt klockan 20:30 lördagen den 20e september.
+
+Steg 5 slutligen målade vi två lager med [Hempels Hempaspeed TF](https://github.com/user-attachments/files/22501381/Datablad_2024_Hempaspeed_tf_se_2024.pdf) i svart kulör.  
+Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september. 
+Det andra lagret var färdigmålat runt klockan 15:40 söndagen den 21e september.
+
+### Problem under målningen
+När vi var klara med conversion primer:n var klockan så sent slagen att vi var tvungna att fortsätta i mörkret med två kraftiga byggstrålkastare. Dessa lös upp skrovet såpass väl att skrovet, som nu var ljust rosa till färgen, drog till sig flertalet myggor och andra insekter. Eftersom primern har ett övermålningsfönster på 30-60 minuter, och färgen redan var torr till följd av det torra vädret (regnskurarna under helgen till trots), så kunde vi inte vänta med första lagret Hempaspeed. Det finns därför ett flertal knottror i bottenskrovet till följd av insekter som målats in i färgen.
+
+### Resultat
+Vid en inspektion runt klockan 20 tisdagen den 23e september kändes färgen torr. Jag provade inte dess hårdhet då jag vill vara säker på att den härdat så att jag inte repar färgen. Med undantag för "insektsknottrorna" (se ovan) så kändes färgen slät och fin. Jag har goda förhoppningar inför nästa säsong.
+
+### Framöver
+Enligt instruktion från Hempel ska bottenskrovet målas inför varje sjösättning. Jag tänker att om jag sjösätter 2026 så kan jag hoppa över att måla då eftersom vi målat två lager Hempaspeed i höst. Det ger också möjlighet att vid nästa upptagning utvärdera resultatet.  
+Oavsett bör nästa ommålning inkludera en bortslipning av inbäddade insekter. Konsultera Hempel om hur det ska göras! Förhoppningsvis kan vi slippa att måla på ny conversion primer på berörda områden då de jämfört med den totala arean är mycket små.
