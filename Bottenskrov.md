@@ -46,3 +46,5 @@ Vid en inspektion runt klockan 20 tisdagen den 23e september kändes färgen tor
 ### Framöver
 Enligt instruktion från Hempel ska bottenskrovet målas inför varje sjösättning. Jag tänker att om jag sjösätter 2026 så kan jag hoppa över att måla då eftersom vi målat två lager Hempaspeed i höst. Det ger också möjlighet att vid nästa upptagning utvärdera resultatet.  
 Oavsett bör nästa ommålning inkludera en bortslipning av inbäddade insekter. Konsultera Hempel om hur det ska göras! Förhoppningsvis kan vi slippa att måla på ny conversion primer på berörda områden då de jämfört med den totala arean är mycket små.
+
+Det är svårt att se var man målat om man målar svart på svart. Om vi ska måla fler än 1 lager i framtiden kan det vara värt att köpa olika färger för lagrena med omväxlande ljus/mörk färg, och avsluta med den mörkare färgen ytterst.
