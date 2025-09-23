@@ -11,7 +11,7 @@ Inför bottenmålning mätte jag upp hur mycket bottenarea Titania har. Den uppm
 ![3e897efc-818a-491d-9a1a-ee87f10a09ee](https://github.com/user-attachments/assets/273eddff-550d-4020-8925-610f79db1065)
 
 Därefter får man ta till följande marginaler:
-* 5 cm till snubblinjen som inte är uppmätt: 0,5 kvm (per sida)
+* 5 cm till snobblinjen som inte är uppmätt: 0,5 kvm (per sida)
 * 10 cm undertill längst centerlinjen: 2,2 kvm
 * 3 cm runt kanten på rodret: 0,1 kvm
 
@@ -30,7 +30,7 @@ Steg 3 upprepade vi processen, fast med [Hempels Pre-Clean](https://github.com/u
 Steg 4 målade vi botten med [Hempels Conversion Primer](https://github.com/user-attachments/files/22501283/Datablad_Hempel_Conversions_Primer-SE.pdf) i 1 lager. Detta lager var vi klara med runt klockan 20:30 lördagen den 20e september.
 
 Steg 5 slutligen målade vi två lager med [Hempels Hempaspeed TF](https://github.com/user-attachments/files/22501381/Datablad_2024_Hempaspeed_tf_se_2024.pdf) i svart kulör.  
-Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september. 
+Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september.  
 Det andra lagret var färdigmålat runt klockan 15:40 söndagen den 21e september.
 
 ### Färgåtgång
