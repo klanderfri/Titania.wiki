@@ -1,3 +1,6 @@
+## Sommarsäsong 2022
+Köpte (2022-06-18) en bättre batteriladdare ([Victron Blue Smart IP67 vattentät batteriladdare 25A, 12v](https://www.brl.se/sv/artiklar/victron-blue-smart-ip67-vattentat-batteriladdare-25a-12v.html)) från BRL.se och installerade den.
+
 ## Vintersäsong 2022-2023
 Följande renoveringar har gjorts under vintersäsongen:
 * Lagning av krock-skada i fören, under vattenlinjen.
