@@ -33,6 +33,10 @@ Steg 5 slutligen målade vi två lager med [Hempels Hempaspeed TF](https://githu
 Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september. 
 Det andra lagret var färdigmålat runt klockan 15:40 söndagen den 21e september.
 
+### Färgåtgång
+För conversion primern kunde vi med 2,5 liter färg måla ett helt lager och nästan ett helt lager till. Vi uppskattar grovt att vi målat 1,5 lager, och då spillde vi båda ut färg under målningen.  
+För Hempaspeed:en kunde vi med 2,5 liter måla precis 1 lager. Vi använde all färg utan att spilla. Jag tror inte att vi hade vunnit något på att köpa mer färg per lager.
+
 ### Problem under målningen
 När vi var klara med conversion primer:n var klockan så sent slagen att vi var tvungna att fortsätta i mörkret med två kraftiga byggstrålkastare. Dessa lös upp skrovet såpass väl att skrovet, som nu var ljust rosa till färgen, drog till sig flertalet myggor och andra insekter. Eftersom primern har ett övermålningsfönster på 30-60 minuter, och färgen redan var torr till följd av det torra vädret (regnskurarna under helgen till trots), så kunde vi inte vänta med första lagret Hempaspeed. Det finns därför ett flertal knottror i bottenskrovet till följd av insekter som målats in i färgen.
 
