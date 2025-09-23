@@ -33,12 +33,14 @@ _Slipad yta med brun bottenbeväxtning runtom._<br />
 
 **Steg 3** upprepade vi processen, fast med [Hempels Pre-Clean](https://github.com/user-attachments/files/22501348/hempel-preclean-produktdatablad.pdf).
 
-**Steg 4** målade vi botten med [Hempels Conversion Primer](https://github.com/user-attachments/files/22501283/Datablad_Hempel_Conversions_Primer-SE.pdf) i 1 lager. Detta lager var vi klara med runt klockan 20:30 lördagen den 20e september.
+**Steg 4** maskerade vi kanten mot snobblinjen.
+
+**Steg 5** målade vi botten med [Hempels Conversion Primer](https://github.com/user-attachments/files/22501283/Datablad_Hempel_Conversions_Primer-SE.pdf) i 1 lager. Detta lager var vi klara med runt klockan 20:30 lördagen den 20e september.
 
 <img src="https://github.com/user-attachments/assets/1b225053-8bb4-4cfd-b7ce-709d6a86347c" alt="20250920_203431" width="400" /><br />
 _Titania efter applicerad conversion primer._
 
-**Steg 5** slutligen målade vi två lager med [Hempels Hempaspeed TF](https://github.com/user-attachments/files/22501381/Datablad_2024_Hempaspeed_tf_se_2024.pdf) i svart kulör.  
+**Steg 6** slutligen målade vi två lager med [Hempels Hempaspeed TF](https://github.com/user-attachments/files/22501381/Datablad_2024_Hempaspeed_tf_se_2024.pdf) i svart kulör.  
 Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september.  
 Det andra lagret var färdigmålat runt klockan 15:40 söndagen den 21e september.
 
@@ -63,9 +65,9 @@ För conversion primern kunde vi med 2,5 liter färg måla ett helt lager och n�
 För Hempaspeed:en kunde vi med 2,5 liter måla precis 1 lager. Vi använde all färg utan att spilla. Något mer färg i burken hade varit att föredra, men att köpa en extra burk i någon storlek är inte värt det.
 
 ### Problem under målningen
-När vi var klara med conversion primer:n var klockan så sent slagen att vi var tvungna att fortsätta i mörkret med två kraftiga byggstrålkastare. Dessa lös upp skrovet såpass väl att skrovet, som nu var ljust rosa till färgen, drog till sig flertalet myggor och andra insekter. Eftersom primern har ett övermålningsfönster på 30-60 minuter, och färgen redan var torr till följd av det torra vädret (regnskurarna under helgen till trots), så kunde vi inte vänta med första lagret Hempaspeed. Det finns därför ett flertal knottror i bottenskrovet till följd av insekter som målats in i färgen.
+När vi var klara med conversion primern var klockan så sent slagen att vi var tvungna att fortsätta i mörkret med två kraftiga byggstrålkastare. Dessa lös upp skrovet såpass väl att skrovet, som nu var ljust rosa till färgen, drog till sig flertalet myggor och andra insekter. Eftersom primern har ett övermålningsfönster på 30-60 minuter, och färgen redan var torr till följd av det torra vädret (regnskurarna under helgen till trots), så kunde vi inte vänta med första lagret Hempaspeed. Det finns därför ett flertal knottror i bottenskrovet till följd av insekter som målats in i färgen.
 
-Tidigare bottenmålningar från innan jag köpte Titania har lämnat 7 kvadrater om ca 15*15cm fördelade i 5 grupper. Färgkemin på dessa är okänd (liksom med all övrig bottenfärg) och verkar lösa sig med conversion primer:n och Hempaspeed:en. Vi kunde i varierande grad se var dessa fläckar fanns efter att ha målat primer och första lagret Hempaspeed.
+Tidigare bottenmålningar från innan jag köpte Titania har lämnat 7 kvadrater om ca 15*15cm fördelade i 5 grupper. Färgkemin på dessa är okänd (liksom med all övrig bottenfärg) och verkar lösa upp sig i conversion primern och Hempaspeed:en. Vi kunde se var dessa fläckar fanns efter att ha målat över med primern. Efter två lager svart Hempaspeed går det inte längre att se.
 
 <img src="https://github.com/user-attachments/assets/9623525d-73a3-4b50-bf70-acf28b776acc" alt="20250916_192136" width="400" />
 <img src="https://github.com/user-attachments/assets/b9d349ea-543f-4e8a-b955-12e1f1937b6d" alt="20250916_192127" width="400" /><br />
@@ -83,4 +85,4 @@ Vid en inspektion runt klockan 20 tisdagen den 23e september kändes färgen tor
 Enligt instruktion från Hempel ska bottenskrovet målas inför varje sjösättning. Jag tänker att om jag sjösätter 2026 så kan jag hoppa över att måla då eftersom vi målat två lager Hempaspeed i höst. Det ger också möjlighet att vid nästa upptagning utvärdera resultatet.  
 Oavsett bör nästa ommålning inkludera en bortslipning av inbäddade insekter. Konsultera Hempel om hur det ska göras! Förhoppningsvis kan vi slippa att måla på ny conversion primer på berörda områden då de jämfört med den totala arean är mycket små.
 
-Det är svårt att se var man målat om man målar svart på svart. Om vi ska måla fler än 1 lager i framtiden kan det vara värt att köpa olika färger för lagrena med omväxlande ljus/mörk färg, och avsluta med den mörkare färgen ytterst.
+Det är svårt att se var man målat om man målar svart på svart. Om vi ska måla fler än 1 lager i framtiden kan det vara värt att köpa olika färger för lagren, och sedan måla omväxlande med ljus/mörk färg, till exempel vit/grå eller marinblå/svart, och avsluta med den mörkare färgen ytterst.
