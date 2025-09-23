@@ -34,10 +34,20 @@ _Slipad yta med bottenbeväxtning runtom._<br />
 **Steg 3** upprepade vi processen, fast med [Hempels Pre-Clean](https://github.com/user-attachments/files/22501348/hempel-preclean-produktdatablad.pdf).
 
 **Steg 4** målade vi botten med [Hempels Conversion Primer](https://github.com/user-attachments/files/22501283/Datablad_Hempel_Conversions_Primer-SE.pdf) i 1 lager. Detta lager var vi klara med runt klockan 20:30 lördagen den 20e september.
+<img src="https://github.com/user-attachments/assets/1b225053-8bb4-4cfd-b7ce-709d6a86347c" alt="20250920_203431" width="400" /><br />
+_Titania efter applicerad conversion primer._
 
 **Steg 5** slutligen målade vi två lager med [Hempels Hempaspeed TF](https://github.com/user-attachments/files/22501381/Datablad_2024_Hempaspeed_tf_se_2024.pdf) i svart kulör.  
 Det första lagret var färdigmålat runt klockan 21:25 lördagen den 20e september.  
 Det andra lagret var färdigmålat runt klockan 15:40 söndagen den 21e september.
+
+<img src="https://github.com/user-attachments/assets/555a2aaf-accf-4459-90e5-94f1fb735449" alt="20250921_155520" width="400" />
+<img src="https://github.com/user-attachments/assets/36b00431-653e-4f00-b89e-2d71e8a178b7" alt="20250921_155549" width="400" /><br />
+<img src="https://github.com/user-attachments/assets/bc667909-0e4d-45eb-a412-4a5476841e90" alt="20250921_155642" width="400" />
+<img src="https://github.com/user-attachments/assets/1fba477f-2d41-4ad0-8fa2-2a1039a57b0e" alt="20250921_155827" width="400" /><br />
+
+_Bilder på det andra lagret, ca en kvart efter påmålning._<br />
+
 
 ### Gammal skrovskada
 Sommaren 2022 gick jag i Paradiset i Stockholms skärgård på en klippa vid tilläggning. Det orsakade en kross-skada i skrovet i fören strax under vattenlinjen. Ingen vatteninträngning skedde. Jag lagade skadan med polyester och gelcoat. Den lagningen blev inte helt jämn, då jag inte lyckades slipa ner den eftersom vanligt slippapper sätter igen. När vi nu hade tillgång till slipmaskin med slipnät slipade jag ner lagningen så att vi sedan kunde måla över den med primer och Hempaspeed.
