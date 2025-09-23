@@ -40,4 +40,10 @@ En reflektion om injustering av motor: När jag läste om injustering så var de
 Har dragit nya förtenta kablar till mastens motorlanterna och däckstrålkastare. Två ledare för vardera. Har provkört båda lamporna, och de fungerar. Motorlanternan har dock en glödlampa så den bör framgent bytas till motsvarande LED.
 
 ## Underhåll våren 2025
-Har installerat nya eluttag, i akterhytten, på landströmsystemet.
+Har installerat nya eluttag på landströmsystemet.
+* Akterhytten, 3 uttag, vid huvudändan, bedvid dörren, på garderoben.
+* Pentry, 2 uttag, på väggen bakom trappan i nedgången, på aktre skottet.
+* Navbordet, 1 uttag, på aktre skottet (ihopkopplat med uttaget på toaletten).
+* Toaletten, 1 uttag, på främre skottet (ihopkopplat med uttaget på navbordet).
+* Salongen, 2 uttag, ett på vardera sida på främre skottet (ihopkopplade med uttagen i förhytten).
+* Förhytten, 2 uttag, ett på vardera garderob (ihopkopplade med uttagen i salongen).
