@@ -18,7 +18,7 @@ Därefter får man ta till följande marginaler:
 24,8 + 0,5 * 2 + 2,2 + 0,1 = **28,2 kvm**
 
 ## Bottenmålning hösten 2025
-Titania har tidigare varit målad med en okänd bottenfärg. När hon har legat i Roxen har bottenbeväxningen fäst sig, och även om merparten gått att skölja bort med högtryckstvätt har en brun hinna blivit kvar. Denna går att skrubba bort med nylonslippapper, men att skölja bort allt vore att föredra.  
+Titania har tidigare varit målad med en okänd bottenfärg. När hon har legat i Roxen har bottenbeväxningen fäst sig, och även om merparten gått att skölja bort med högtryckstvätt har en brun hinna blivit kvar. Denna går att skrubba bort med nylonslippapper, men att kunna skölja bort allt vore att föredra.  
 Därför beslutade jag mig för att bottenmåla Titania med en färg som ska vara svårare för undervattens-flora och -fauna att fästa sig på.
 
 **Steg 1** var att slipa ner hela bottenarean. Detta gjorde jag med slipmaskin och nätslippapper av kornstorleken P150.
@@ -60,7 +60,7 @@ _Lagningen efter slipning och tvätt._<br />
 
 ### Färgåtgång
 För conversion primern kunde vi med 2,5 liter färg måla ett helt lager och nästan ett helt lager till. Vi uppskattar grovt att vi målat 1,5 lager, och då spillde vi båda ut färg under målningen.  
-För Hempaspeed:en kunde vi med 2,5 liter måla precis 1 lager. Vi använde all färg utan att spilla. Jag tror inte att vi hade vunnit något på att köpa mer färg per lager.
+För Hempaspeed:en kunde vi med 2,5 liter måla precis 1 lager. Vi använde all färg utan att spilla. Något mer färg i burken hade varit att föredra, men att köpa en extra burk i någon storlek är inte värt det.
 
 ### Problem under målningen
 När vi var klara med conversion primer:n var klockan så sent slagen att vi var tvungna att fortsätta i mörkret med två kraftiga byggstrålkastare. Dessa lös upp skrovet såpass väl att skrovet, som nu var ljust rosa till färgen, drog till sig flertalet myggor och andra insekter. Eftersom primern har ett övermålningsfönster på 30-60 minuter, och färgen redan var torr till följd av det torra vädret (regnskurarna under helgen till trots), så kunde vi inte vänta med första lagret Hempaspeed. Det finns därför ett flertal knottror i bottenskrovet till följd av insekter som målats in i färgen.
@@ -70,7 +70,7 @@ Tidigare bottenmålningar från innan jag köpte Titania har lämnat 7 kvadrater
 <img src="https://github.com/user-attachments/assets/9623525d-73a3-4b50-bf70-acf28b776acc" alt="20250916_192136" width="400" />
 <img src="https://github.com/user-attachments/assets/b9d349ea-543f-4e8a-b955-12e1f1937b6d" alt="20250916_192127" width="400" /><br />
 
-_En gamla färgpatchen (akter barbord) syns ligga under stöttan, medan dess tvilling (akter styrbord) syns ligga snett nedanför, för om stöttan._<br />
+_En gamla färgpatch (akter barbord) syns ligga under stöttan, medan dess tvilling (akter styrbord) syns ligga snett nedanför, för om stöttan._<br />
 <br />
 <img src="https://github.com/user-attachments/assets/75f424cf-064c-45b7-b0eb-f020c48488bd" alt="20250916_192058" width="400" />
 <img src="https://github.com/user-attachments/assets/55e08db5-c9a2-46d7-9dad-c991c5609bb1" alt="20250914_165411" width="400" /><br />
