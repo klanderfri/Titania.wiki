@@ -7,9 +7,23 @@ Tänk på att Litium-batterier, till skillnad från konventionella batterier, IN
 ![LiFePO4-battery-charge-table](https://github.com/user-attachments/assets/84e4707f-3079-4165-978d-bb819dce99b6)
 
 ## 230V (landström)
-Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel som är dragen längst taklisten på styrbords sida. Elskåpet sitter på skottet längst akterut i styrbordshytten. Till elskåpet är följande komponenter inkopplade:
-* Batteriladdare (styrbordshytten)
-* Eluttag (styrbordshytten)
-* Eluttag (sittbrunnen)
+Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel som är dragen längst taklisten på styrbords sida. Elskåpet sitter på skottet längst akterut i akterpiken. Till elskåpet är följande komponenter inkopplade:
+* Batteriladdare (akterpiken)
+* Eluttag (se tabell nedan)
 
+Grupp | Antal | Platser | Notering 
+--- | --- | --- | --- 
+Akterpiken | 1 uttag | akter om dörren in till akterhytten | 
+Sittbrunnen | 1 uttag | på styrbordssätets framkant | har endast 1 faktiskt uttag
+Akterhytten | 3 uttag | vid huvudändan, bedvid dörren, på garderoben | 
+Pentry | 2 uttag | på väggen bakom nedgången, på aktre skottet | 
+Navbordet | 1 uttag | på aktre skottet | ihopkopplat med uttaget på toaletten 
+Toaletten | 1 uttag | på främre skottet | ihopkopplat med uttaget på navbordet 
+Salongen | 2 uttag | ett på vardera sida på främre skottet | ihopkopplade med uttagen i förhytten 
+Förhytten | 2 uttag | ett på vardera garderob | ihopkopplade med uttagen i salongen 
+
+### Intag
+Landströmen kan i dagsläget bara matas från uttaget i fören.<br />
 <img src="https://user-images.githubusercontent.com/25903995/235706112-406f35ce-1f95-40b0-9986-a771a2c88e44.jpg" title="Intag för landström." width="448">
+
+I framtiden är tanken att landströmen enkelt ska kunna kopplas om till invertern som drivs från batterierna.
