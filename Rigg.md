@@ -24,4 +24,4 @@ Om en vantskruv har en för kort längd följer på det att motsvarande vant-vaj
 
 ## Inlägg till förstagslöpare
 Löparen, på förstaget, som låter oss gissa förseglet har två halvbågeformade inlägg av hårdplast. En föll ner i hamnbassängen sensommaren 2024, den andra är i behåll men väldigt sliten. Utifrån mätningar på det kvarvarande inlägget kan ersättare konstrueras utifrån måtten i bilden nedan.
-<img alt="20251130_211955" src="https://github.com/user-attachments/assets/817c5f52-7491-43fe-abc3-c911af92c980" width="300" />
+<img alt="20251130_222551" src="https://github.com/user-attachments/assets/2e24ac71-4d34-4d46-ab13-96e99a988d1b" width="300" />
