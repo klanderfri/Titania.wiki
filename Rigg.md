@@ -21,3 +21,7 @@ Om en vantskruv har en för kort längd följer på det att motsvarande vant-vaj
 <img alt="20240915_153100" src="https://github.com/user-attachments/assets/9892267f-0e40-45d6-ac47-b15b17c40a75" width="300" />
 <img alt="20240915_153108" src="https://github.com/user-attachments/assets/a6bb1835-e9dd-4de9-95d7-281834a5417b" width="300" />
 <img alt="20240915_153302" src="https://github.com/user-attachments/assets/d323d0c2-9c03-4502-aaa5-dae0df7ea33c" width="300" />
+
+## Inlägg till förstagslöpare
+Löparen, på förstaget, som låter oss gissa förseglet har två halvbågeformade inlägg av hårdplast. En föll ner i hamnbassängen sensommaren 2024, den andra är i behåll men väldigt sliten. Utifrån mätningar på det kvarvarande inlägget kan ersättare konstrueras utifrån måtten i bilden nedan.
+<img alt="20251130_211955" src="https://github.com/user-attachments/assets/817c5f52-7491-43fe-abc3-c911af92c980" width="300" />
