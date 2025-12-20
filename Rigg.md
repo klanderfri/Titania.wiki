@@ -23,5 +23,9 @@ Om en vantskruv har en för kort längd följer på det att motsvarande vant-vaj
 <img alt="20240915_153302" src="https://github.com/user-attachments/assets/d323d0c2-9c03-4502-aaa5-dae0df7ea33c" width="300" />
 
 ## Inlägg till förstagslöpare
-Löparen, på förstaget, som låter oss gissa förseglet har två halvbågeformade inlägg av hårdplast. En föll ner i hamnbassängen sensommaren 2024, den andra är i behåll men väldigt sliten. Utifrån mätningar på det kvarvarande inlägget kan ersättare konstrueras utifrån måtten i bilden nedan.
+Löparen, på förstaget, som låter oss hissa förseglet har två halvbågeformade inlägg av hårdplast. En föll ner i hamnbassängen sensommaren 2024, den andra är i behåll men väldigt sliten. Utifrån mätningar på det kvarvarande inlägget kan ersättare konstrueras utifrån måtten i bilden nedan.
+
 <img alt="20251130_222551" src="https://github.com/user-attachments/assets/2e24ac71-4d34-4d46-ab13-96e99a988d1b" width="300" />
+
+Inläggen går att 3D-printa utifrån modellen [Halyard-Swivel-Inserts-Hood-Seafurl-810-LD-part-6017-001.stl](https://github.com/klanderfri/Titania/blob/main/Parts/Halyard-Swivel-Inserts-Hood-Seafurl-810-LD-part-6017-001.stl)  
+Se även [förstagsmanualen, sida 20-21](https://github.com/klanderfri/Titania/files/11673139/Hunter_35_51108910.pdf)
