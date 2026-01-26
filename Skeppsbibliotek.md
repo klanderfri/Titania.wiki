@@ -5,13 +5,13 @@
 * [Hamnguiden 8](https://lmf.no/se/produkt/havneguiden-8/) - Utgåva 3
 * [Genvägar i Stockholms skärgård](https://hydrographica.se/shop/genvagsboken-utgava-2/) - Utgåva 2
 
-### Hydrographicas specialsjökort
+### Specialsjökort - [Hydrographica](https://hydrographica.se/shop/?kategori=specialsjokort)
 * [Stockholm mellanskärgård](https://hydrographica.se/shop/615-stockholm-mellan/) - Lådna-Husaröleden-Möjaskärgården - Utgåva 1
 
-### Sjökort
+### Sjökort - [LinSS](https://linss.se/sjokort/)
 * Roxen
 
-### Båtsportkort
+### Båtsportkort - [Sjöfartsverket](https://www.sjofartsverket.se/globalassets/tjanster/sjokort/sjokortskatalog-2025.pdf)
 * Göta kanal - 2022
 * Ostkusten - 2021
 * Stockholm Norra- 2022
