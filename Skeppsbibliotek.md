@@ -1,12 +1,12 @@
 ## Navigationsdokument
 
 ## Piloter
-* Hamnguiden 7 - Utgåva 2
-* Hamnguiden 8 - Utgåva 3
-* Genvägar i Stockholms skärgård - Utgåva 2
+* [Hamnguiden 7](https://lmf.no/se/produkt/havneguiden-7/) - Utgåva 2
+* [Hamnguiden 8](https://lmf.no/se/produkt/havneguiden-8/) - Utgåva 3
+* [Genvägar i Stockholms skärgård](https://hydrographica.se/shop/genvagsboken-utgava-2/) - Utgåva 2
 
 ### Hydrographicas specialsjökort
-* Stockholm mellanskärgård - Lådna-Husaröleden-Möjaskärgården
+* [Stockholm mellanskärgård](https://hydrographica.se/shop/615-stockholm-mellan/) - Lådna-Husaröleden-Möjaskärgården - Utgåva 1
 
 ### Sjökort
 * Roxen
@@ -20,4 +20,4 @@
 * Mälaren-Hjälmaren - 2020
 
 ### Annat
-* Kort 1 - 2023
+* [Kort 1](https://www.sjofartsverket.se/globalassets/tjanster/sjokort/kort1.pdf) - 2023
