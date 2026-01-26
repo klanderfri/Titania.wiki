@@ -14,7 +14,7 @@
 ### Båtsportkort - [Sjöfartsverket](https://www.sjofartsverket.se/globalassets/tjanster/sjokort/sjokortskatalog-2025.pdf)
 * Göta kanal - 2022
 * Ostkusten - 2021
-* Stockholm Norra- 2022
+* Stockholm Norra - 2022
 * Stockholm Mellan - 2020
 * Stockholm Södra - 2022
 * Mälaren-Hjälmaren - 2020
