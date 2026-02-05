@@ -29,6 +29,11 @@ AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem.
 En dator med båtspecifik programvara förinstallerad i hårdvara anpassad för inkoppling till NMEA-nätverk.
 https://shop.hatlabs.fi/products/halpi2-computer?variant=51691471896907
 
+### 12-volts pekskärm
+För att kunna använda datorn behövs en HDMI-kompatibel skärm som kan köras på 12-voltssytemet.
+* 15,6 tum - https://www.aliexpress.com/item/1005006165971254.html
+* 13,3 tum - https://www.aliexpress.com/item/1005006148104044.html
+
 ## Reservkraftsbrytare
 En reservkraftsbrytare behövs för att skifta mellan landström och inverter-ström när eluttagen ska matas. Brytaren behöver ha två stabila lägen (ett för landström, ett för inverter) samt ett off-läge. Läget för invertern behöver ha 3 poler (nolla, fas, samt slutning av fjärraktivering av invertern så den kör igång när inverter-läget aktiveras) medan läget för landström behöver minst 2 (nolla och fas).
 En brytare är nödvändig. Om inverterns uttag kopplas direkt till centralen kommer denna kabels han-kontakt att bli strömförande få landströmmen kopplas in, och vice-versa.
