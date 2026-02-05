@@ -6,7 +6,7 @@
 För konvertering av motorgivarnas (vattentemperatur, oljetryck) analoga värden till NMEA-signaler som kan avläsas av och visas på plotterskärmen.
 * https://www.albacombi.com/
 
-## AIS
+## AIS - DIY
 AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem. Färdiga lösningar finns från de stora tillverkarna, men är ofta dyra. En open-source-lösning är billigare att köpa in och ger större frihet kring användning och konfiguration, men kräver mer arbete för att fungera.
 * https://www.youtube.com/watch?v=PCKWElaCTPg
 * https://openplotter.readthedocs.io/latest/
@@ -25,14 +25,21 @@ AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem.
 * https://shop.openmarine.net/home/14-daisy-hat-ais-receiver.html
 * https://openplotter.readthedocs.io/latest/serial/connectingdAISy.html
 
+## AIS - Färdiga system
+
+### ONWA AIS Transponder
+Klass B+ transponder, kräver tillköp av antenner.
+* https://www.marinwebben.se/ais/sotdma/onwa-ks-200a-ais-transponder
+
 ## Båtanpassad dator
 En dator med båtspecifik programvara förinstallerad i hårdvara anpassad för inkoppling till NMEA-nätverk.
-https://shop.hatlabs.fi/products/halpi2-computer?variant=51691471896907
+* https://shop.hatlabs.fi/products/halpi2-computer?variant=51691471896907
 
 ### 12-volts pekskärm
 För att kunna använda datorn behövs en HDMI-kompatibel skärm som kan köras på 12-voltssytemet.
 * 15,6 tum - https://www.aliexpress.com/item/1005006165971254.html
 * 13,3 tum - https://www.aliexpress.com/item/1005006148104044.html
+* med flera andra storlekar...
 
 ## Reservkraftsbrytare
 En reservkraftsbrytare behövs för att skifta mellan landström och inverter-ström när eluttagen ska matas. Brytaren behöver ha två stabila lägen (ett för landström, ett för inverter) samt ett off-läge. Läget för invertern behöver ha 3 poler (nolla, fas, samt slutning av fjärraktivering av invertern så den kör igång när inverter-läget aktiveras) medan läget för landström behöver minst 2 (nolla och fas).
