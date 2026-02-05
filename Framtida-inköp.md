@@ -25,6 +25,10 @@ AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem.
 * https://shop.openmarine.net/home/14-daisy-hat-ais-receiver.html
 * https://openplotter.readthedocs.io/latest/serial/connectingdAISy.html
 
+## Båtanpassad dator
+En dator med båtspecifik programvara förinstallerad i hårdvara anpassad för inkoppling till NMEA-nätverk.
+https://shop.hatlabs.fi/products/halpi2-computer?variant=51691471896907
+
 ## Reservkraftsbrytare
 En reservkraftsbrytare behövs för att skifta mellan landström och inverter-ström när eluttagen ska matas. Brytaren behöver ha två stabila lägen (ett för landström, ett för inverter) samt ett off-läge. Läget för invertern behöver ha 3 poler (nolla, fas, samt slutning av fjärraktivering av invertern så den kör igång när inverter-läget aktiveras) medan läget för landström behöver minst 2 (nolla och fas).
 En brytare är nödvändig. Om inverterns uttag kopplas direkt till centralen kommer denna kabels han-kontakt att bli strömförande få landströmmen kopplas in, och vice-versa.
