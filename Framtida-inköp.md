@@ -31,6 +31,9 @@ AIS behövs för att kunna se, och bli sedd av, andra båtars navigationssystem.
 Klass B+ transponder, kräver tillköp av antenner.
 * https://www.marinwebben.se/ais/sotdma/onwa-ks-200a-ais-transponder
 
+### Matsutec AIS Transponder
+* http://www.matsutec.cn/Matsutec-HP-528A-4-3-inch-Color-LCD-Chart-Plotter-Built-in-Class-B-AIS-Transponder-Combo-High-Sensit
+
 ## Båtanpassad dator
 En dator med båtspecifik programvara förinstallerad i hårdvara anpassad för inkoppling till NMEA-nätverk.
 * https://shop.hatlabs.fi/products/halpi2-computer?variant=51691471896907
