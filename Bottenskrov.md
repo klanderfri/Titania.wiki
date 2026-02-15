@@ -1,3 +1,6 @@
+## Dyvika
+Kölsvinet dräneras genom en dyvika som tätas med en [dyvikaskruv på 15 mm i diameter](https://www.hjertmans.se/sv/produkt/vatten-vvs/dyvikor-lanspluggar/dyvikaskruv-massing-liten).
+
 ## Area
 TLDR: Titania har knappt **30 kvm bottenarea**.
 
