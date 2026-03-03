@@ -1,10 +1,11 @@
-Namn: Titania<br/>
-Tillverkare: Fabola Boats<br/>
-Modell: Diva 39 ([Sailguide.com](https://www.sailguide.com/batfakta/diva-39), [FabolaYachts.se](http://www.fabolayachts.se/fabolayachts/divahistorik))<br/>
-Längd: 11,8 meter (39 fot)<br/>
-Masthöjd: ca 17 meter<br/>
-Djupgående: ca 1,8 meter<br/>
-Vikt (vid sjösättning): 5,5 ton
+Namn: Titania  
+Tillverkare: Fabola Boats  
+Modell: Diva 39 ([Sailguide.com](https://www.sailguide.com/batfakta/diva-39), [FabolaYachts.se](http://www.fabolayachts.se/fabolayachts/divahistorik))  
+Längd: 11,8 meter (39 fot)  
+Masthöjd: ca 17 meter  
+Djupgående: ca 1,8 meter  
+Vikt (vid sjösättning): 5,5 ton  
+SRS: 1,033 ([2026](https://github.com/user-attachments/files/25714164/srs-diva-39.pdf))
 
 ## Foton av [@klanderfri](https://github.com/klanderfri)
 
