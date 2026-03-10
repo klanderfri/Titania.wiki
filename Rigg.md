@@ -29,3 +29,6 @@ Löparen, på förstaget, som låter oss hissa förseglet har två halvbågeform
 
 Inläggen går att 3D-printa utifrån modellen [Halyard-Swivel-Inserts-Hood-Seafurl-810-LD-part-6017-001.stl](https://github.com/klanderfri/Titania/blob/main/Parts/Halyard-Swivel-Inserts-Hood-Seafurl-810-LD-part-6017-001.stl)  
 Se även [förstagsmanualen, sida 20-21](https://github.com/klanderfri/Titania/files/11673139/Hunter_35_51108910.pdf)
+
+## Nitar i förstaget
+Löpskenan runt förstaget är nitad. Ersättningsnitar ska vara monelnitar 4,8mm * 10,0mm med ett huvud på 9,4mm i diameter. 
