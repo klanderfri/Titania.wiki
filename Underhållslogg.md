@@ -55,3 +55,6 @@ Förhytten | 2 uttag | ett på vardera garderob | ihopkopplade med uttagen i sal
 
 ## Underhåll hösten 2025
 Har bottenmålat med Hempaspeed TF, se [_Bottenmålning hösten 2025_](https://github.com/klanderfri/Titania/wiki/Bottenskrov#bottenm%C3%A5lning-h%C3%B6sten-2025).
+
+## Underhåll våren 2026
+Tre av de översta fyra nitarna i förstagsskenan är borta eller skadade. Dessa har ersatts med nya monelnitar på 4,8mm * 10,0mm. Huvudena är dock lite drygt 1mm mindre än de gamla vilket ger ett litet glapp mellan de två översta delarna i skenan.
