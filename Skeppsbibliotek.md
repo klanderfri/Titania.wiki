@@ -7,6 +7,7 @@
 
 ### Specialsjökort - [Hydrographica](https://hydrographica.se/shop/?kategori=specialsjokort)
 * [Stockholm mellanskärgård](https://hydrographica.se/shop/615-stockholm-mellan/) - Lådna-Husaröleden-Möjaskärgården - Utgåva 1
+* [Ostkusten](https://hydrographica.se/shop/hg62-ostkusten/) - Översiktskort - Landsort-S:t Anna-Västervik
 
 ### Sjökort - [LinSS](https://linss.se/sjokort/)
 * Roxen
