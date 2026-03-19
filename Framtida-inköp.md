@@ -49,3 +49,12 @@ En reservkraftsbrytare behövs för att skifta mellan landström och inverter-st
 En brytare är nödvändig. Om inverterns uttag kopplas direkt till centralen kommer denna kabels han-kontakt att bli strömförande få landströmmen kopplas in, och vice-versa.
 * https://www.tme.eu/se/details/gx1653p/kamstromstallare/lovato-electric/
 * https://lastatungt.se/stromforsorjning/inverter-omformare/prioriteringsrela-skanbatt-3600va-us-16?gad_source=1
+
+## Uppgradering av utseende
+För att ge Titania ett trevligare utseende, och få henne att skilja sig från "generic sailboat" är planen att successivt framöver uppgradera henne till att ha svart botten och gröna fribord med guld/gult som snobblinjer. Däcket kan beläggas med flexiteak, och när seglerna behöver bytas bör de ersättas med segel i svart material.
+
+Bilder för inspiration finns nedan.
+
+<img width="448" alt="AI-enhanced bild på Titania på Göta kanal till att ha svart botten, gröna fribord, snobblinje i guld, och teak-däck." src="https://github.com/user-attachments/assets/a4c09733-9462-400e-bf25-527e22551ab4" />
+<img width="448" alt="AI-enhanced bild på Titania på Göta kanal till att ha svart botten, gröna fribord, snobblinje i guld, och teak-däck." src="https://github.com/user-attachments/assets/a9dd85d3-43b3-4325-a00f-0bf7e4197e6c" />
+<img width="448" alt="AI-generad bild på seglande segelbåt med svart botten, gröna fribord, snobblinje i guld, teak-däck, och svarta segel." src="https://github.com/user-attachments/assets/88a1f548-8720-456f-8496-41e666b2de8d" />
