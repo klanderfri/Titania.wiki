@@ -87,3 +87,7 @@ Bilder för inspiration finns nedan.
 > Är 6st såna celler
 
 > 22x115x105mm per cell, utan anslutningsterminalerna
+
+## Multifunktionsblandare till köket
+I köket finns idag en kran för sötvatten, och en kran för sjövatten. Båda kranarna har blandare för varmt och kallt vatten. Vid renovering av köket bör dessa två separata kranar ersättas med en multi-funktionskran som har stöd för både sötvatten och sjövatten i separata kanaler.  
+[CREA 3-vägs vattenkran kök med dusch, 360° vridbar kökskran](https://www.amazon.se/dp/B0CYWH9NG5?ref=cm_sw_r_cso_cp_apan_dp_AH77G1Q1DDPMNH6PB9GD&ref_=cm_sw_r_cso_cp_apan_dp_AH77G1Q1DDPMNH6PB9GD&social_share=cm_sw_r_cso_cp_apan_dp_AH77G1Q1DDPMNH6PB9GD&th=1)
