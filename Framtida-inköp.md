@@ -58,3 +58,32 @@ Bilder för inspiration finns nedan.
 <img width="448" alt="AI-enhanced bild på Titania på Göta kanal till att ha svart botten, gröna fribord, snobblinje i guld, och teak-däck." src="https://github.com/user-attachments/assets/a4c09733-9462-400e-bf25-527e22551ab4" />
 <img width="448" alt="AI-enhanced bild på Titania på Göta kanal till att ha svart botten, gröna fribord, snobblinje i guld, och teak-däck." src="https://github.com/user-attachments/assets/a9dd85d3-43b3-4325-a00f-0bf7e4197e6c" />
 <img width="448" alt="AI-generad bild på seglande segelbåt med svart botten, gröna fribord, snobblinje i guld, teak-däck, och svarta segel." src="https://github.com/user-attachments/assets/88a1f548-8720-456f-8496-41e666b2de8d" />
+
+## Solcellsinstallation
+2026-03-08 13:03 skrev Erik följande på Facebook Messenger:
+
+> En sak vi kan titta på senare är att designa om Titanias batterisystem och solpaneler "on a budget" för mer kapacitet, jag tittar ju på att byta på 12v sidan till ett litet LTO startbatteri med en förbrukningsbank 12v LiFePO4 och DC-DC laddning mellan start & förbrukning (men jag slänger också in en 48V förbrukningsbank samt en separat 12V LTO bank för bogpropellern) på Wind Lady. 
+
+> Jag kommer I och med det troligen ha både en MPPT regulator för solpanel och ett par solpaneler över, en fet 12v inverter, eventuellt en liten 230v laddare för startbatteri osv (ey yo, bästa pris, bara för dig kompis! 😁) och jag har dessutom hittat vad som verkar vara en bra budgetvariant på bidirectional DC-DC laddare från RCNUN I Kina att sätta mellan start och förbrukning samt en leverantör av budget LTO celler.
+
+> Gör man då en liknande operation på Titania med att separera bankerna och stoppa in ett rejält lifepo4 förbrukningsbatteri samt ett LTO startbatteri med dc-dc laddare emellan, men behåller allt på 12v, så går det tex att få ett färdigt marint 12V/628Ah batteri från Nkon I Nederländerna för runt 8k+frakt om du kan lyckas hitta plats för det, tex längst in i arbetspiken längs väggen, (Width: 640 mm, Depth: 245 mm, Height: 220 mm), och då kan man behålla befintlig laddare och elsystem i övrigt. Det går också att få tag på slim-batterier från Kina som vi pratade om som går sätta på vägg eller i fack under golv, men de blir dyrare per kwh. 
+
+> Jag tror tex mina nuvarande solpaneler från Wind Lady skulle gå att sätta på såna här fästen och sätta en på varje sida på utsidan av pushpit på Titania. Visst, man kommer få fälla ner dom i en del hamnar, när man ska köra göta kanal och slussa osv, men det är nog absolut lägst arbetsinsats och relativt låg kostnad för att få på 2x150w, även om man I längden hellre nog vill ha båge: https://erlandsonsbrygga.se/noa-solpanelhallare-justerbar/
+
+> Ett annat alternativ för batterier är att behålla ett av dina nuvarande Winston lithiumbatterier som startbatteri eftersom det bevisligen fungerar som start i stället för att byta till LTO, och stoppa in separat förbrukningsbatteri, då sparar man ett par tusenlappar.
+
+> En fördel det ger att separera är att man inte kan dra ur startbatteri med förbrukning på 12v sidan, och de moderna lithiumbatterierna har dessutom vettiga skyddskretsar som stänger av innan du skadar batterierna genom att gå för lågt, vilket dina nuvarande inte har. (plus att du säkert får ut över 6ggr  mer energi ur ett sånt förbrukningsbatteri, så mycket mindre batteriångest) 
+
+> Helt separat från det så har jag råkat felköpa en grej som ska skydda batterierna och slå av vid låg spänning som inte går ställa på rätt spänning för mitt bogpropellerbatteri... Men det skulle vara helt rätt som skydd för dina nuvarande batterier. 😅
+
+> <img width="521" height="539" alt="image" src="https://github.com/user-attachments/assets/4d63cb1c-4cc3-497d-b2f1-b1317f78e2f7" />
+
+> Det LTO startbatteri jag funderar på att sätta in är bara typ 12x15x15cm stort och väger under 4kg, men kan leverera 600A under kort tid (bara 20Ah kapacitet dock, så I teorin tomt på 2min om man skulle maxa det, I praktiken så bör man dock inte tömma det snabbare än 6min för att vara inom spec för cellerna, 600A är bara för tidsperioder "sekunder") 😁
+
+> Förvisso mått utan plastlåda runt, blir lite större i praktiken
+
+> <img width="448" alt="image" src="https://github.com/user-attachments/assets/9bfeb5ad-f8dd-4b8d-97b5-f63084f4a8a7" />
+
+> Är 6st såna celler
+
+> 22x115x105mm per cell, utan anslutningsterminalerna
