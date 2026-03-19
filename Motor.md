@@ -48,6 +48,18 @@ Alla delar till filtret såsom det var vid båtköp:
 Filtret såsom monterat vid båtköp:
 <img src="https://github.com/klanderfri/Titania/assets/25903995/db1e8c49-c983-4ed5-9ff1-03d8555c5c2c" title="" height="448">
 
+## Motorsensorer
+Motorn har tre öppningar för montering av sensorer. Vid byte av sensorer bör man sträva efter att ersätta sensorerna för olja och kylvatten med sensorer som mäter både temperatur och tryck.
+
+### Kylvatten
+I orginal är kylvattensensorn gängad enligt **3/8" 18 PT thread** (japansk version av brittisk standard), men kan ersättas med **3/8" 18 NPT** vilket är en amerikansk standard som i praktiken fungerar lika bra.
+
+### Olja
+Sensorn för oljan är gängad enligt **1/8" x 28 BSPP**, även kallad G06 eller G1/8".
+
+### Varvtal
+Vid montering ska varvtalssensorn vara gängad enligt **M18x1.5mm** och klara varvtal upp till 4000 RPM. Anledningen till denna varvtalsbegränsning är att motorn har en kontinuerlig marschfart på 3400 RPM, och toppfart (begränsad till 1 timmes körning) på 3600 RPM. En sensor på 3000 RPM kommer vara för lite, medan en sensor på 5000 RPM inte kommer att nyttja 28% av utrymmet.
+
 ## Motoruppgraderingar
 ### Troligen utan ombyggnad av motorkåpan
 * **Yanmar 2GM20: 18hp**, Exakt samma storlek, direkt drop-in
