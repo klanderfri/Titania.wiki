@@ -26,8 +26,7 @@ De är av modellen "Whale Watermaster 2.0 gpm".
 * [Whale Watermaster - installation och manual](https://github.com/user-attachments/files/15951983/766.50_v4_0519_sr_db.pdf)
 
 ## Länspumpar ##
-Det finns två länspumpar på Titania.
-* En gul som följde med i köpet och som varken fungerar eller är inkopplad.
+Titania har en ordinarie, elektrisk länspump neddragen till den aktre delen av kölsvinet.
 * [Biltema-länspump - manual](https://github.com/user-attachments/files/22503383/Biltema-lanspump-259739-Manual.pdf)
 
 ## Säkerhet ##
