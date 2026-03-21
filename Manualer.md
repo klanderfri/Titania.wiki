@@ -32,3 +32,6 @@ Det finns två länspumpar på Titania.
 
 ## Säkerhet ##
 * [rescueME PLB1 - användarmanual](https://github.com/user-attachments/files/22503674/rescueME-PLB1-user_manual.pdf) (PLB som sitter i skepparflytvästen)
+
+## Plotter
+* [Garmin Echomap Plus 92sv](https://www.garmin.com/sv-SE/p/592925/) - Styrpulpeten
