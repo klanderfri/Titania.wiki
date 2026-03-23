@@ -22,3 +22,9 @@ SRS: 1,033 ([2026](https://github.com/user-attachments/files/25714164/srs-diva-3
 <img src="https://github.com/klanderfri/Titania/assets/25903995/9e0a6b8b-9482-4c26-88cc-e7bd6a56f245" title="Titania i Sprickopp på Lilla Nassa sommaren 2022 (ca 59°23'48.87&quot;N 19°11'38.14&quot;O)" width="448">
 
 <img src="https://github.com/klanderfri/Titania/assets/25903995/bb13e3b2-f05f-4072-b2c9-c0567f3e94cd" title="Titania i södra halvan av Skärvassa sommaren 2022 (ca 59°12'16.60&quot;N 18°42'41.05&quot;E)" width="448">
+
+## Tidigare ägare
+I något skede i Titanias historia har hon ägts av Elsa Pettersson och Nils Järvsäter. Detta indikeras av märkningen under navigationsbordslocket (se bild). Det är dock oklart när.
+<img src="https://github.com/user-attachments/assets/edf8a765-c5cd-488c-9256-55f9fa1ab573" title="Märkning under locket på navigationsbordet." width="448">
+
+Titania har även ägts av Jens Lundh, fram till 2022-05-14 då hon köptes av Björn Larsson.
