@@ -25,6 +25,7 @@ SRS: 1,033 ([2026](https://github.com/user-attachments/files/25714164/srs-diva-3
 
 ## Tidigare ägare
 I något skede i Titanias historia har hon ägts av Elsa Pettersson och Nils Järvsäter. Detta indikeras av märkningen under navigationsbordslocket (se bild). Det är dock oklart när.
+
 <img src="https://github.com/user-attachments/assets/edf8a765-c5cd-488c-9256-55f9fa1ab573" title="Märkning under locket på navigationsbordet." width="448">
 
 Titania har även ägts av Jens Lundh, fram till 2022-05-14 då hon köptes av Björn Larsson.
