@@ -1,7 +1,7 @@
 Den gamla panelen vid ratten var dåligt fäst mot bågen. Målet är att byta ut den mot en mer stabil konstruktion.
 
 <img src="https://github.com/user-attachments/assets/add2f89d-a1b2-4f25-b08a-140c2ab8afb3" title="Instrumentpanel ovanifrån" height="448"><br />
-<img src="https://github.com/user-attachments/assets/74b24850-97b2-4a5a-bdfe-09bc33ae9aea" title="Instrumentpanel underifrån" width="448">
+<img src="https://github.com/user-attachments/assets/ad9253e1-146f-478d-8e0f-61bea53afa2f" title="Instrumentpanel underifrån" width="448">
 
 # Komponenter
  * Panelskiva - Valfritt trä, [fräst](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/Styrpidestal-Platta-600x350.svg) ur [limfog av furu](https://www.bauhaus.se/hyllplan-limfog-furu-18x400x800mm).
