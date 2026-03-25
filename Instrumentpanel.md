@@ -4,7 +4,7 @@ Den gamla panelen vid ratten var dåligt fäst mot bågen. Målet är att byta u
 <img src="https://github.com/user-attachments/assets/74b24850-97b2-4a5a-bdfe-09bc33ae9aea" title="Instrumentpanel underifrån" width="448">
 
 # Komponenter
- * Panelskiva - Valfritt trä, [fräst](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/Styrpidestal-Platta-600x350.dxf) ur [limfog av furu](https://www.bauhaus.se/hyllplan-limfog-furu-18x400x800mm).
+ * Panelskiva - Valfritt trä, [fräst](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/Styrpidestal-Platta-600x350.svg) ur [limfog av furu](https://www.bauhaus.se/hyllplan-limfog-furu-18x400x800mm).
  * Vantskruvar - För stöd mot bågen, [M8 - 105mm](https://www.jula.se/catalog/fritid/bat/battillbehor/batbeslag/vantskruv-650539/).
  * Fästöglor - För fäste mellan vantskruv och panel, [inköpta från Repbutiken](https://repbutiken.se/produkter/tillbehor/oval-fastogla-krom/).
  * Vantskruvfästen - För fäste mellan vantskruv och panel, [3D-printade](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/Kil-spacerl.stl).
