@@ -20,5 +20,8 @@ För bågfästet mot panelen:
  * 2st M8 "vanliga" brickor A4
  * 2st M8 inredningbrickor A4
 
-För vantskruvfästena mot bågen
+För vantskruvfästena mot bågen:
  * 4st M5x13mm insexskruv A4
+
+För vantskruvfästena mot panelen:
+ * 2st 3,5x16mm försänkt spånskiveskruv A4
