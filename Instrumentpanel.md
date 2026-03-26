@@ -25,3 +25,12 @@ För vantskruvfästena mot bågen:
 
 För vantskruvfästena mot panelen:
  * 2st 3,5x16mm försänkt spånskiveskruv A4
+
+# Montering
+När man monterar fästena för vantskruvarna mot panelen är det viktigt att placera dom rätt för att vinklarna ska stämma.
+
+Avståndet mellan panelens nederkant och fästenas överkant ska vara ca 95mm.  
+<img src="https://github.com/user-attachments/assets/3ee95909-9439-4197-9b27-04b0a0b1e842" title="Fästenas vertikala placering" width="448">
+
+Avståndet mellan panelens kant och fästenas ytterkant ska vara ca 35mm.  
+<img src="https://github.com/user-attachments/assets/a93765a7-1db5-4245-888f-7ed05e66f4d0" title="Fästenas horisontella placering" width="448">
