@@ -34,3 +34,18 @@ Avståndet mellan panelens nederkant och fästenas överkant ska vara ca 95mm.
 
 Avståndet mellan panelens kant och fästenas ytterkant ska vara ca 35mm.  
 <img src="https://github.com/user-attachments/assets/a93765a7-1db5-4245-888f-7ed05e66f4d0" title="Fästenas horisontella placering" width="448">
+
+# Träbehandlingar
+Panelen kan behandlas på olika sätt för att få lämpligt utseende och motståndskraft mot saltvatten.
+
+## Bets och marinvarnish
+Ett enkelt alternativ är att måla panelen med träbets och sen när den torkat lägga några lager marin-varnish ovanpå.
+
+## Mahogny-plywood och glasfiber
+Ett annat alternativ är att använda [mahognyplywood av lite enklare kvalitet](https://www.hjertmans.se/sv/produkt/inredning-dacksutrustning/mahogny-svarvad-12-mm-1-4-skiva) och sen
+1. lägga ett lager glasfiber
+2. lägga 2-3 lager epoxy
+3. slipa plant
+4. lägga ett lager klarlack
+
+Det ger extra styvhet då man i praktiken skapar ett sandwichlaminat och en tåligare yta, samtidigt som det fortfarande går enkelt att borra nya hål med träverktyg. Dessutom ser det visuellt nära identiskt ut med en träyta som bara är klarlackad.
