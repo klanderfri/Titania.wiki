@@ -56,7 +56,7 @@ _Bilder på det andra lagret, ca en kvart efter påmålning._<br />
 
 
 ### Gammal skrovskada
-Sommaren 2022 gick jag i Paradiset i Stockholms skärgård på en klippa vid tilläggning. Det orsakade en kross-skada i skrovet i fören strax under vattenlinjen. Ingen vatteninträngning skedde. Jag lagade skadan med polyester och gelcoat. Den lagningen blev inte helt jämn, då jag inte lyckades slipa ner den eftersom vanligt slippapper sätter igen. När vi nu hade tillgång till slipmaskin med slipnät slipade jag ner lagningen så att vi sedan kunde måla över den med primer och Hempaspeed.
+Sommaren 2022 gick jag i Paradiset i Stockholms skärgård [på en klippa](https://geohack.toolforge.org/geohack.php?language=sv&pagename=Titania_grundst%C3%B6tning&params=59.476104_N_18.808757_E_type:landmark_region:SE) vid tilläggning. Det orsakade en kross-skada i skrovet i fören strax under vattenlinjen. Ingen vatteninträngning skedde. Jag lagade skadan med polyester och gelcoat. Den lagningen blev inte helt jämn, då jag inte lyckades slipa ner den eftersom vanligt slippapper sätter igen. När vi nu hade tillgång till slipmaskin med slipnät slipade jag ner lagningen så att vi sedan kunde måla över den med primer och Hempaspeed.
 
 <img src="https://github.com/user-attachments/assets/8a0f7418-f854-4510-af6a-d1245f842f3c" alt="20250920_162129" width="400" />
 <img src="https://github.com/user-attachments/assets/b4cece37-3f8e-4fdb-8b85-3fd07989c4a1" alt="20250920_162132" width="400" /><br />
