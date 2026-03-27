@@ -3,6 +3,8 @@ På Titania finns det en svensk nationsflagga att flyga från aktern. Utöver de
 ## Klubbvimplar
 * Scouterna
 * Linköpings Segelsällskap
+* Oceanseglingsklubben
+* Svenska Sjöräddningssällskapet
 
 ## Lek-flaggor
 * Jolly Roger
