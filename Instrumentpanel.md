@@ -43,9 +43,9 @@ Ett enkelt alternativ är att måla panelen med träbets och sen när den torkat
 
 ## Mahogny-plywood och glasfiber
 Ett annat alternativ är att använda [mahognyplywood av lite enklare kvalitet](https://www.hjertmans.se/sv/produkt/inredning-dacksutrustning/mahogny-svarvad-12-mm-1-4-skiva) och sen
-1. lägga ett lager glasfiber
-2. lägga 2-3 lager epoxy
-3. slipa plant
-4. lägga ett lager klarlack
+1. lägga ett lager [glasfiberväv](https://www.biltema.se/bat/batvard/glasfibervav/glasfibervav-1-m2-2000060473)
+2. lägga 2-3 lager epoxy, [NM Laminering 275](https://www.paintpro.se/farg/nm-lamineringsepoxi-275a/) alternativt [Lamineringsepoxi](https://www.biltema.se/bat/batvard/epoxi/lamineringsepoxi-15-liter-2000052332) (lägg efterföljande lager inom 2 timmar, innan den blivit en trög gel)
+3. slipa plant (till P400)
+4. lägga ett lager klarlack, [uretanalkyd](https://www.biltema.se/bat/batvard/batfarger/travard/batlack-uretanalkyd-075-liter-2000022672) eller [fernissa](https://www.bauhaus.se/fernissa-international-original-750ml)
 
 Det ger extra styvhet då man i praktiken skapar ett sandwichlaminat och en tåligare yta, samtidigt som det fortfarande går enkelt att borra nya hål med träverktyg. Dessutom ser det visuellt nära identiskt ut med en träyta som bara är klarlackad.
