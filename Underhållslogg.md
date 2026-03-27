@@ -7,7 +7,7 @@ Följande renoveringar har gjorts under vintersäsongen:
 * Renovering av packbox (nya radialtätningar, ny bronsbussning, byte från smörjning med fett till smörjning med olja).
 * Renovering av propeller (fullständing demontering, beläggning och erosionsgropar bortslipade på nav och propellerblad, stötkuddar för bladen bytta, nya stoppskruvar).
 * Renovering av motor-propelleraxel-koppling (demonterad, avrostad och elförzinkad).
-* Reparation av roder (spickan som uppstod i rodret efter [¶sommarens grundstötning](https://geohack.toolforge.org/geohack.php?language=sv&pagename=Titania_grundst%C3%B6tning&params=58.753842_N_17.553719_E_type:landmark_region:SE) har lagats av [AB Motala Båtvarv](http://www.motalaboat.se/).
+* Reparation av roder (spickan som uppstod i rodret efter [sommarens grundstötning](https://geohack.toolforge.org/geohack.php?language=sv&pagename=Titania_grundst%C3%B6tning&params=58.753842_N_17.553719_E_type:landmark_region:SE) har lagats av [AB Motala Båtvarv](http://www.motalaboat.se/).
 * Byte av cutless-lager.
 * Installation av landström (huvudintag, fuktsäkert elskåp, eluttag i sittbrun och styrbord akterkoj).
 
