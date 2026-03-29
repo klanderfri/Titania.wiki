@@ -6,8 +6,8 @@ För motormanualer, se [Motor - Manualer](https://github.com/klanderfri/Titania/
 * [595-540-S-Selden-rigg-manual.pdf](https://github.com/user-attachments/files/22503369/595-540-S-Selden-rigg-manual.pdf) (Riggmanual från Seldén)
 
 ## Autopilot ##
-* [ACU-100 Installation instructions](https://github.com/klanderfri/Titania/files/14131468/Evolution.EV-1.and.ACU.Installation.instructions.87180-6-EN.pdf)
-* [ACU-100 mounting template](https://github.com/klanderfri/Titania/files/14131469/Evolution.ACU-100.ACU-150.mounting.template.87192-2_WEB.pdf)
+* [Raymarine ACU-100 Installation instructions](https://github.com/klanderfri/Titania/files/14131468/Evolution.EV-1.and.ACU.Installation.instructions.87180-6-EN.pdf)
+* [Raymarine ACU-100 mounting template](https://github.com/klanderfri/Titania/files/14131469/Evolution.ACU-100.ACU-150.mounting.template.87192-2_WEB.pdf)
 
 ## VHF ##
 * [IC-M323 - produktblad](https://github.com/user-attachments/files/22503407/IC-M323_leaflet.pdf)
