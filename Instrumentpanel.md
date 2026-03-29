@@ -27,6 +27,7 @@ För vantskruvfästena mot panelen:
  * 2st 3,5x16mm försänkt spånskiveskruv A4
 
 # Montering
+## Nedre stöd
 När man monterar fästena för vantskruvarna mot panelen är det viktigt att placera dom rätt för att vinklarna ska stämma.
 
 Avståndet mellan panelens nederkant och fästenas överkant ska vara ca 95mm.  
@@ -34,6 +35,9 @@ Avståndet mellan panelens nederkant och fästenas överkant ska vara ca 95mm.
 
 Avståndet mellan panelens kant och fästenas ytterkant ska vara ca 35mm.  
 <img src="https://github.com/user-attachments/assets/a93765a7-1db5-4245-888f-7ed05e66f4d0" title="Fästenas horisontella placering" width="448">
+
+# Tätning för autopilot
+![Messenger_creation_704C6AFC-F7AA-4664-808A-8B7A6DD3B672](https://github.com/user-attachments/assets/b5240bba-372c-4284-891c-56a4f9804a16)
 
 # Träbehandlingar
 Panelen kan behandlas på olika sätt för att få lämpligt utseende och motståndskraft mot saltvatten.
