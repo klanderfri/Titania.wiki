@@ -37,7 +37,10 @@ Avståndet mellan panelens kant och fästenas ytterkant ska vara ca 35mm.
 <img src="https://github.com/user-attachments/assets/a93765a7-1db5-4245-888f-7ed05e66f4d0" title="Fästenas horisontella placering" width="448">
 
 # Tätning för autopilot
-![Messenger_creation_704C6AFC-F7AA-4664-808A-8B7A6DD3B672](https://github.com/user-attachments/assets/b5240bba-372c-4284-891c-56a4f9804a16)
+Autopiloten har en kontrollpanels vars utformning specas av tillverkaren Raymarine enligt nedan:  
+<img src="https://github.com/user-attachments/assets/b5240bba-372c-4284-891c-56a4f9804a16" title="Fästenas horisontella placering" height="448">
+
+Vid demontering av den gamla instrumentpanelen visade sig att det finns en 1,4mm tjockt skumgummitäning mellan kontrollpanelen och den underligande panelpaterialet. För att bibehålla tätningen bör [en ny skäras ut](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/gasket-for-raymarine-acu-100-autopilot-display.svg).
 
 # Träbehandlingar
 Panelen kan behandlas på olika sätt för att få lämpligt utseende och motståndskraft mot saltvatten.
