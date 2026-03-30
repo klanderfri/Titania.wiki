@@ -9,7 +9,7 @@ Den gamla panelen vid ratten var dåligt fäst mot bågen. Målet är att byta u
  * Fästöglor - För fäste mellan vantskruv och panel, [inköpta från Repbutiken](https://repbutiken.se/produkter/tillbehor/oval-fastogla-krom/).
  * Vantskruvfästen - För fäste mellan vantskruv och panel, [3D-printade](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/Kil-spacerl.stl).
  * Vantskruvfästen - För fästen mellan vantskruv och metallbåge, [inköpta från Amazon](https://www.amazon.se/dp/B094XQ77SX?ref=ppx_yo2ov_dt_b_fed_asin_title).
- * Bågfäste - För fäste mellan panel och metallbåge, [Del mot panel](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/B%C3%A5gf%C3%A4ste-topp-1.stl), [Del för låsning mot båge](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/B%C3%A5gf%C3%A4ste-topp-2.stl).
+ * Bågfäste - För fäste mellan panel och metallbåge, [Del mot panel](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/B%C3%A5gf%C3%A4ste-Topp-Framsida.stl), [Del för låsning mot båge](https://github.com/klanderfri/Titania/blob/main/Parts/Instrumentpanel/B%C3%A5gf%C3%A4ste-Topp-Baksida.stl).
 
 # Beslag
 För bågfästet mot panelen:
