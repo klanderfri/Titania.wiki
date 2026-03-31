@@ -7,6 +7,9 @@
 * 1/4" till 4-6, 8-13mm
 * 3/8" till 8, 10, 12-13, 16-17, 19, 21mm
 
+## Multihylsor
+* 3/8" till 9-21mm
+
 ## Fasta nycklar
 * 5.5, 6-9, 20-24mm (sänkta) 
 * 8-19mm (lena) 
