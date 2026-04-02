@@ -57,4 +57,7 @@ Förhytten | 2 uttag | ett på vardera garderob | ihopkopplade med uttagen i sal
 Har bottenmålat med Hempaspeed TF, se [_Bottenmålning hösten 2025_](https://github.com/klanderfri/Titania/wiki/Bottenskrov#bottenm%C3%A5lning-h%C3%B6sten-2025).
 
 ## Underhåll våren 2026
-Tre av de översta fyra nitarna i förstagsskenan är borta eller skadade. Dessa har ersatts med nya monelnitar på 4,8mm * 10,0mm. Huvudena är dock lite drygt 1mm mindre än de gamla vilket ger ett litet glapp mellan de två översta delarna i skenan.
+* Tre av de översta fyra nitarna i förstagsskenan är borta eller skadade. Dessa har ersatts med nya monelnitar på 4,8mm * 10,0mm. Huvudena är dock lite drygt 1mm mindre än de gamla vilket ger ett litet glapp mellan de två översta delarna i skenan.
+* En vattenslang med filter är dragen till kölsvinet. Den är kopplad till en ventil som styr intaget till motorns impeller. Normalläget är att ta sjövatten utifrån. Vid vatteninträngning kan ventilen, via luckan i skottet mot toaletten, kopplas om till att ta kylvatten från kölsvinet istället och således fungera som en extra länspump.
+* En ny kallvattenkran har installerats på toaletten vid handfatet. Den tar, likt den tidigare kranen, vatten från sjön utifrån.
+* En ögondusch finns nu monterad på skottet akter om pentryt. Påfyllning finnes i skåpet på toaletten. Se [Sjukvård](https://github.com/klanderfri/Titania/wiki/Sjukv%C3%A5rd).
