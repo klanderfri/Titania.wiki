@@ -91,3 +91,15 @@ Bilder för inspiration finns nedan.
 ## Multifunktionsblandare till köket
 I köket finns idag en kran för sötvatten, och en kran för sjövatten. Båda kranarna har blandare för varmt och kallt vatten. Vid renovering av köket bör dessa två separata kranar ersättas med en multi-funktionskran som har stöd för både sötvatten och sjövatten i separata kanaler.  
 [CREA 3-vägs vattenkran kök med dusch, 360° vridbar kökskran](https://www.amazon.se/dp/B0CYWH9NG5?ref=cm_sw_r_cso_cp_apan_dp_AH77G1Q1DDPMNH6PB9GD&ref_=cm_sw_r_cso_cp_apan_dp_AH77G1Q1DDPMNH6PB9GD&social_share=cm_sw_r_cso_cp_apan_dp_AH77G1Q1DDPMNH6PB9GD&th=1)
+
+## Skyddsmask
+För att mer bekvämt kunna arbeta med slipning, epoxy-hantering, och andra gas- och partikel-osanitära arbeten vore en helmask mer lämplig än som nu kombinera en halvmask med skyddsglasögon då de tillsammans inte passar bra.
+* [Helmask](https://www.amazon.de/-/en/3M-Reusable-Medium-safety-certified/dp/B00FYNN6NQ/)
+* Gasfilter
+* Partikelfilter
+* [Visirskyddsfilm](https://www.amazon.de/-/en/SZONEE-Removable-Covers-Compatible-Protection/dp/B0DFLVWZZZ/?th=1)
+
+## Brandskydd
+För att bättre skydda båten mot bränder vore det bra med [passiva släckningsstickers](https://ferosticker.com/products/ferosticker-f01?variant=55654111248767) i
+* Motorrummet
+* Elcentralen
