@@ -106,9 +106,9 @@ För att bättre skydda båten mot bränder vore det bra med [passiva släckning
 
 ## Sjökort
 För översikt över tryckta sjökort
- * [Nautic Center](https://www.nautic-center.se/sv-se/shop/yrke/sjokort/british-admirality-ga110)
- * [Bookharbour](https://www.bookharbour.com/chart-selector)
- * [Maryland Nautical](https://mdnautical.com/233-british-admiralty)
+ * [Nautic Center](https://www.nautic-center.se/sv-se/shop/yrke/sjokort/british-admirality-ga110) 🇸🇪
+ * [Bookharbour](https://www.bookharbour.com/chart-selector) 🇬🇧
+ * [Maryland Nautical](https://mdnautical.com/233-british-admiralty) 🇺🇸
 
 För drömmar och planerande
  * [Norra Färöarna](https://www.nautic-center.se/sv-se/shop/faero-islands-northern-part-ba3567)
