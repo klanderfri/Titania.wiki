@@ -103,3 +103,15 @@ För att mer bekvämt kunna arbeta med slipning, epoxy-hantering, och andra gas-
 För att bättre skydda båten mot bränder vore det bra med [passiva släckningsstickers](https://ferosticker.com/products/ferosticker-f01?variant=55654111248767) i
 * Motorrummet
 * Elcentralen
+
+## Sjökort
+För översikt över tryckta sjökort
+ * [Nautic Center](https://www.nautic-center.se/sv-se/shop/yrke/sjokort/british-admirality-ga110)
+ * [Bookharbour](https://www.bookharbour.com/chart-selector)
+ * [Maryland Nautical](https://mdnautical.com/233-british-admiralty)
+
+För drömmar och planerande
+ * [Norra Färöarna](https://www.nautic-center.se/sv-se/shop/faero-islands-northern-part-ba3567)
+ * [Södra Färöarna](https://www.nautic-center.se/sv-se/shop/faero-islands-southern-part-ba3568)
+ * [Västra Island](https://mdnautical.com/c-scotland-adjacent-islands-iceland/8515-british-admiralty-nautical-chart-2733-dyrholaey-to-snaefellsjokull.html)
+ * [Nordatlanten](https://www.bookharbour.com/admiralty-chart-4011-north-atlantic-ocean-northern-part)
