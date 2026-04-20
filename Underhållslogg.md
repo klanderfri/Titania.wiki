@@ -61,3 +61,4 @@ Har bottenmålat med Hempaspeed TF, se [_Bottenmålning hösten 2025_](https://g
 * En vattenslang med filter är dragen till kölsvinet. Den är kopplad till en ventil som styr intaget till motorns impeller. Normalläget är att ta sjövatten utifrån. Vid vatteninträngning kan ventilen, via luckan i skottet mot toaletten, kopplas om till att ta kylvatten från kölsvinet istället och således fungera som en extra länspump.
 * En ny kallvattenkran har installerats på toaletten vid handfatet. Den tar, likt den tidigare kranen, vatten från sjön utifrån.
 * En ögondusch finns nu monterad på skottet akter om pentryt. Påfyllning finnes i skåpet på toaletten. Se [Sjukvård](https://github.com/klanderfri/Titania/wiki/Sjukv%C3%A5rd).
+* Har bytt motorolja. Tömt ut ca 1,5 liter gammal olja och fyllt på med ca 1,0 liter ny Mineral 15W-40 Diesel Inboard Oil ([Biltema 30-569](https://www.biltema.se/bat/batmotor/motorvard/batmotorolja/dieselolja-inombordare-15-w-40-4-l-2000053029)).
