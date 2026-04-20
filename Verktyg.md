@@ -6,6 +6,7 @@
 ## Djupa hylsor
 * 1/4" till 4-6, 8-13mm
 * 3/8" till 8, 10, 12-13, 16-17, 19, 21mm
+* 1/2" till 30mm
 
 ## Multihylsor
 * 3/8" till 9-21mm
@@ -27,6 +28,7 @@
 * 1/2" till 3/8"
 
 ## Förlängare
+* 1/4", 145mm
 * 3/8", 30mm
 * 3/8", 60mm
 * 3/8", 135mm
