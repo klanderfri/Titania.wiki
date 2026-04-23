@@ -51,7 +51,7 @@ Samtliga fjädrar i radialtätningarna har bytts mot rostfria dito ([kullagret.c
 https://user-images.githubusercontent.com/25903995/235187479-7624a38f-4b3f-4dc2-9fdc-3c6947e6a8ef.mp4
 
 # Nya propellern
-Våren 2026 inköptes en ny trebladig foldrande Volvo Penta-propeller.
+Våren 2026 inköptes en begagnad trebladig foldrande Volvo Penta-propeller.
 
 Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara  
 22+(22×2×0,2)≈31cm.
