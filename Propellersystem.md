@@ -18,7 +18,7 @@ Lagret ([Hjertmans art.nr. 7757-2538](https://www.hjertmans.se/produkter/motor-t
 <img src="https://user-images.githubusercontent.com/25903995/233671814-68720b71-b5bf-406f-b7a2-0237eab5cb35.jpg" title="Hållare för cutless-lager." height="448">
 
 ## Propeller
-Propellern är en foldingpropeller i mässing med 2 blad. Nav-muttern är i brons och lossas med en hylsa i storlek MX.
+Propellern är en foldingpropeller i mässing med 2 blad med radien 20cm navcentrum-till-bladtopp. Nav-muttern är i brons och lossas med en hylsa i storlek MX.
 
 <img src="https://user-images.githubusercontent.com/25903995/233674789-1eda15c3-f271-4634-9e21-890505b11bc3.jpg" title="Nav-muttern monterad i propellern." width="448">
 
