@@ -51,15 +51,20 @@ Samtliga fjädrar i radialtätningarna har bytts mot rostfria dito ([kullagret.c
 https://user-images.githubusercontent.com/25903995/235187479-7624a38f-4b3f-4dc2-9fdc-3c6947e6a8ef.mp4
 
 # Nya propellern
-Våren 2026 inköptes en ny trebladig foldrande Volvo Penta-propeller. Propellernavet är stämplat 358124.
+Våren 2026 inköptes en ny trebladig foldrande Volvo Penta-propeller.
 
+Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara  
+22+(22×2×0,2)≈31cm.
+
+## Axel
 Propelleraxeln är 135 cm lång och är 25mm i diameter. Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
 
+## Nav
 Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 
 Navmuttern är M16 med gängstigning 1,5mm, är 18mm djup, och har ytterdimesionen 30mm.
 
-Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara 22+(22×2×0,2)≈31cm.
+Navet är stämplat 358124. 
 
 ## Noter
 Not 1: Vid demonteringen av propellernavet hade komponenterna ärgat så mycket att det krävdes någonstans mellan 6 och 8 tons kraft i hydralpress för att få isär navet från axeln. Detta i kombination med ett för spetsigt tryckblock gjorde att ena sidan av gängan trycktes in och förstörde de översta tre gängorna. För att kunna få på axelnavsmuttern behövde gängan därför slipas ner till en kortare längd.
