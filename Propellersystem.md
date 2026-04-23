@@ -59,7 +59,7 @@ Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 
 Navmuttern är M16 med gängstigning 1,5mm, är 18mm djup, och har ytterdimesionen 30mm.
 
-Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara 22*1,2≈27cm.
+Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara 22+(22*2*0,2)≈31cm.
 
 ## Noter
 Not 1: Vid demonteringen av propellernavet hade komponenterna ärgat så mycket att det krävdes någonstans mellan 6 och 8 tons kraft i hydralpress för att få isär navet från axeln. Detta i kombination med ett för spetsigt tryckblock gjorde att ena sidan av gängan trycktes in och förstörde de översta tre gängorna. För att kunna få på axelnavsmuttern behövde gängan därför slipas ner till en kortare längd.
