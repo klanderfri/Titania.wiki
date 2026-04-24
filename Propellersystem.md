@@ -69,7 +69,10 @@ Propelleraxeln är 135 cm lång och är 25mm i diameter. Gängan är 26mm lång 
 ## Nav
 Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 
-Navet är stämplat 358124. 
+Navet är stämplat 358124.
+
+## Blad
+Propellerbladen har numret 358337 ingjutet under Volvo-loggan.
 
 ## Noter
 Not 1: Vid demonteringen av propellernavet hade komponenterna ärgat så mycket att det krävdes någonstans mellan 6 och 8 tons kraft i hydralpress för att få isär navet från axeln. Detta i kombination med ett för spetsigt tryckblock gjorde att ena sidan av gängan trycktes in och förstörde de översta tre gängorna. För att kunna få på axelnavsmuttern behövde gängan därför slipas ner till en kortare längd.
