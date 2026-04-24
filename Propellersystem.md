@@ -60,11 +60,15 @@ För att montera propellern behövs
 * 3 axlar för bladen, 16mm i diameter, 62mm långa.
 * 3 insexskruvar för att låsa bladens axlar från att trilla ur, M5, 16mm långa.
 * 2 stoppskruvar, M8, 20mm långa.
-* 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimesionen 30mm.
+* 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimensionen 30mm.
 * 1 plattkil, 6*6*45mm, rundade ändar (DIN6885).
+
+<img width="448" alt="20260424_003124" src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
 
 ## Axel
 Propelleraxeln är 135 cm lång och är 25mm i diameter. Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
+
+<img width="448" alt="20260424_003025" src="https://github.com/user-attachments/assets/5b4a767f-21d0-4b55-94a7-455544553cdb" />
 
 ## Nav
 Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
@@ -72,7 +76,10 @@ Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 Navet är stämplat 358124.
 
 ## Blad
-Propellerbladen har numret 358337 ingjutet under Volvo-loggan.
+Propellerbladen har numret 358337 ingjutet under Volvo-loggan.  
+<img width="448" alt="20260424_042030" src="https://github.com/user-attachments/assets/f3b44923-fc93-4408-974b-bf5db72fafcf" />  
+<img width="448" alt="20260424_042022" src="https://github.com/user-attachments/assets/8bca481f-f62b-45c5-bf49-c0a10d85e144" />  
+<img width="448" alt="20260424_042015" src="https://github.com/user-attachments/assets/f4cdc11b-e23f-4187-9b92-98ea49d84930" />
 
 ## Noter
 Not 1: Vid demonteringen av propellernavet hade komponenterna ärgat så mycket att det krävdes någonstans mellan 6 och 8 tons kraft i hydralpress för att få isär navet från axeln. Detta i kombination med ett för spetsigt tryckblock gjorde att ena sidan av gängan trycktes in och förstörde de översta tre gängorna. För att kunna få på axelnavsmuttern behövde gängan därför slipas ner till en kortare längd.
