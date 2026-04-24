@@ -64,8 +64,10 @@ För att montera propellern behövs
 * 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimensionen 30mm.
 * 1 plattkil, 6*6*45mm, rundade ändar (DIN6885).
 
+[Installationsmanual](https://github.com/user-attachments/files/27035229/installation-instructions-folding-props.pdf)
+
 <img width="448" alt="20260424_045938" src="https://github.com/user-attachments/assets/cea8a068-f40b-4ab4-b4a2-9f016a042b83" />  
-<img width="448" alt="20260424_045912" src="https://github.com/user-attachments/assets/ed1f846c-60e1-42be-ae1e-a6750a62d9bb" />
+<img width="448" alt="20260424_045912" src="https://github.com/user-attachments/assets/ed1f846c-60e1-42be-ae1e-a6750a62d9bb" />  
 
 <img width="448" alt="20260424_003124" src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
 
