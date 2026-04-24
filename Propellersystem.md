@@ -42,7 +42,7 @@ Stoppkuddarna som hindrar att bladen slår i propellern vid utfällning är hand
 Packboxen är en oljesmord ([Biltema art.nr. 36-319](https://www.biltema.se/bat/batmotor/motorvard/batmotorolja/vaxelhusolja-ep-sae-90-2000017670)) packbox med följande interna delar:
 * Bronsbussning, diamantmönster ([kullagret.com art.nr. COB090.2540](https://www.kullagret.com/product/cob090-2540-bronsbussning))
 * Radialtätning (AS 25x47x7 NBR) mot båtens insida ([kullagret.com art.nr. RT.AS25477](https://www.kullagret.com/product/as-25x47x7-radialtatning))
-* 2 radialtätningar mellan packboxens olja och sjösvattnet (AS 25x35x6 NBR) mot båtens insida ([kullagret.com art.nr. R.AS25356](https://www.kullagret.com/product/as-25x35x6-radialtatning))
+* 2 radialtätningar mellan packboxens olja och sjövattnet (AS 25x35x6 NBR) mot båtens insida ([kullagret.com art.nr. R.AS25356](https://www.kullagret.com/product/as-25x35x6-radialtatning))
 
 Samtliga fjädrar i radialtätningarna har bytts mot rostfria dito ([kullagret.com art.nr. RF.25](https://www.kullagret.com/product/mm-rostfri-fjader-7))
 
