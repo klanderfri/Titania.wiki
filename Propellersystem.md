@@ -66,6 +66,13 @@ För att montera propellern behövs
 * 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimensionen 30mm.<sup>[4]</sup>
 * 1 plattkil, 6*6*45mm, rundade ändar (DIN6885).
 
+Vid monteringen 2026-04-24 användes följande ändringar mot installationsinstruktionerna:
+* Navmuttern spändes till ~70Nm/50lbft/7kgm.
+* Ingen musse-pigg-bricka (del 2 i bild B:3 i insturktionsmanuallen) användes.
+* För gänglåsning (del 4 och 7 i bild B:3) användes [Permatex Code 27111](https://www.motonet.se/produkt/permatex-ganglasning-stark-rod-10-ml?product=60-2308).
+* Låsskruvarna (del 7 i bild B:3) för bladaxlarna spändes på känsla då momentnyckel saknades för deras bits.
+* Kuggarna och bladaxlarna (del 5 och 6 i bild B:3) smördes med [marin- och entreprenadfett CA-2](https://www.swedol.se/swedol-marin-entreprenadfett-pg-1001001.html).
+
 [Installationsmanual](https://github.com/user-attachments/files/27035229/installation-instructions-folding-props.pdf)
 
 <img width="448" alt="20260424_045938" src="https://github.com/user-attachments/assets/cea8a068-f40b-4ab4-b4a2-9f016a042b83" />  
