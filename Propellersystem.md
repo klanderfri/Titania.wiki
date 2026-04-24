@@ -56,6 +56,8 @@ Våren 2026 inköptes en begagnad trebladig foldrande Volvo Penta-propeller.
 Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara  
 22+(22×2×0,2)≈31cm.
 
+Propellern är LH (Left-handed), d.v.s. den driver moturs sett från aktern och medurs sett från fören.
+
 ## Montering
 För att montera propellern behövs
 * 3 axlar för bladen, 16mm i diameter, 62mm långa.
@@ -82,7 +84,7 @@ Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 Navet är stämplat 358124.
 
 ## Blad
-Propellerbladen har numret 358337 ingjutet under Volvo-loggan.  
+Propellerbladen har numret 358337(6?) ingjutet under Volvo-loggan. Det indikerar att bladen har stigningen 17x12 tum.  
 <img width="448" alt="20260424_042030" src="https://github.com/user-attachments/assets/f3b44923-fc93-4408-974b-bf5db72fafcf" />  
 <img width="448" alt="20260424_042022" src="https://github.com/user-attachments/assets/8bca481f-f62b-45c5-bf49-c0a10d85e144" />  
 <img width="448" alt="20260424_042015" src="https://github.com/user-attachments/assets/f4cdc11b-e23f-4187-9b92-98ea49d84930" />
