@@ -63,7 +63,7 @@ För att montera propellern behövs
 * 3 axlar för bladen, 16mm i diameter, 62mm långa.
 * 3 insexskruvar för att låsa bladens axlar från att trilla ur, M5, 16mm långa.
 * 2 stoppskruvar, M8, 20mm långa.
-* 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimensionen 30mm.
+* 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimensionen 30mm.<sup>[4]</sup>
 * 1 plattkil, 6*6*45mm, rundade ändar (DIN6885).
 
 [Installationsmanual](https://github.com/user-attachments/files/27035229/installation-instructions-folding-props.pdf)
@@ -95,3 +95,5 @@ Not 1: Vid demonteringen av propellernavet hade komponenterna ärgat så mycket 
 Not 2: Till skillnad från gängstigningen 2,0mm som är vanligare för M16-gängor.
 
 Not 3: Det vill säga längst hela axel-hålet i navet.
+
+Not 4: Notera att navmuttern är högergängad, dvs lossas moturs precis som vanliga muttrar.
