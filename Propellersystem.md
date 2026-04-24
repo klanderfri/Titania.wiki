@@ -56,12 +56,16 @@ Våren 2026 inköptes en begagnad trebladig foldrande Volvo Penta-propeller.
 Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara  
 22+(22×2×0,2)≈31cm.
 
+## Montering
 För att montera propellern behövs
 * 3 axlar för bladen, 16mm i diameter, 62mm långa.
 * 3 insexskruvar för att låsa bladens axlar från att trilla ur, M5, 16mm långa.
 * 2 stoppskruvar, M8, 20mm långa.
 * 1 navmutter, M16 med gängstigning 1,5mm, 18mm hög, ytterdimensionen 30mm.
 * 1 plattkil, 6*6*45mm, rundade ändar (DIN6885).
+
+<img width="448" alt="20260424_045938" src="https://github.com/user-attachments/assets/cea8a068-f40b-4ab4-b4a2-9f016a042b83" />  
+<img width="448" alt="20260424_045912" src="https://github.com/user-attachments/assets/ed1f846c-60e1-42be-ae1e-a6750a62d9bb" />
 
 <img width="448" alt="20260424_003124" src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
 
