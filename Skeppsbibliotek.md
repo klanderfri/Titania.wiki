@@ -19,6 +19,8 @@
 * Stockholm Mellan - 2020
 * Stockholm Södra - 2022
 * Mälaren-Hjälmaren - 2020
+* Hanöbukten - 2026
+* Kalmarsund - 2023
 
 ### Annat
 * [Kort 1](https://www.sjofartsverket.se/globalassets/tjanster/sjokort/kort1.pdf) - 2023
