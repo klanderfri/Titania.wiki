@@ -81,7 +81,7 @@ Vid monteringen 2026-04-24 användes följande ändringar mot installationsinstr
 <img width="448" alt="20260424_003124" src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
 
 ## Axel
-Propelleraxeln är 135 cm lång och är 25mm i diameter. Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
+Propelleraxeln är 25mm i diameter. Vid köp var den 135 cm lång, och för att passa den bättre mot cutless-lagret sågade jag av cirka 8,4cm, vilket efter slipning och avfasning av axelns nya ända gör den till ca 126,5cm lång ände-till-ände, och cirka 117,5cm lång från nav-till-ände. Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
 
 <img width="448" alt="20260424_003025" src="https://github.com/user-attachments/assets/5b4a767f-21d0-4b55-94a7-455544553cdb" />
 
@@ -91,7 +91,7 @@ Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 Navet är stämplat 358124.
 
 ## Blad
-Propellerbladen har numret 358337(6?) ingjutet under Volvo-loggan. Det indikerar att bladen har stigningen 17x12 tum.  
+Propellerbladen har numret 3583376 ingjutet under Volvo-loggan. Det indikerar att bladen har stigningen 17x12 tum.  
 <img width="448" alt="20260424_042030" src="https://github.com/user-attachments/assets/f3b44923-fc93-4408-974b-bf5db72fafcf" />  
 <img width="448" alt="20260424_042022" src="https://github.com/user-attachments/assets/8bca481f-f62b-45c5-bf49-c0a10d85e144" />  
 <img width="448" alt="20260424_042015" src="https://github.com/user-attachments/assets/f4cdc11b-e23f-4187-9b92-98ea49d84930" />
