@@ -62,8 +62,6 @@ Propellern är LH (Left-handed), d.v.s. den driver moturs sett från aktern och 
 <img width="448" title="Propellern i foldrande läge." src="https://github.com/user-attachments/assets/cdbb49b4-8497-49bf-9c9d-b3c3394ee49e" />
 <img width="448" title="Propellern sett från sidan." src="https://github.com/user-attachments/assets/efa727a8-7e03-4be8-890a-fd05b30333a7" />
 <img width="448" title="Nya och gamla propellern bredvid varandra." src="https://github.com/user-attachments/assets/1894f931-d278-4b29-92be-b35043ebc7cb" />
-<img width="448" title="Navet på axeln, utan mutter." src="https://github.com/user-attachments/assets/bf4a9af8-7340-48c1-808c-d067c396a385" />
-<img width="448" title="Navet på axeln, med mutter och stoppskruvar." src="https://github.com/user-attachments/assets/aaa00e19-48ab-4e5f-863a-9729e4220917" />
 <img width="448" title="Etikett på propellerns kartong." src="https://github.com/user-attachments/assets/292e49ed-19f4-431d-be5d-075fd7495a51" />
 
 ## Montering
@@ -96,6 +94,9 @@ Propelleraxeln är 25mm i diameter och är ca 126,5cm lång.<sup>[5]</sup> Gäng
 Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 
 Navet är stämplat 358124.
+
+<img width="448" title="Navet på axeln, utan mutter." src="https://github.com/user-attachments/assets/bf4a9af8-7340-48c1-808c-d067c396a385" />
+<img width="448" title="Navet på axeln, med mutter och stoppskruvar." src="https://github.com/user-attachments/assets/aaa00e19-48ab-4e5f-863a-9729e4220917" />
 
 ## Blad
 Propellerbladen har numret 3583376 ingjutet under Volvo-loggan. Det indikerar att bladen har stigningen 17x12 tum.  
