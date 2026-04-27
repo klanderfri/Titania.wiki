@@ -58,12 +58,12 @@ Monterad har propellern en radie på 22cm (från navets centrum till ytterkant p
 
 Propellern är LH (Left-handed), d.v.s. den driver moturs sett från aktern och medurs sett från fören.
 
-<img width="4032" height="3024" alt="20260424_203505" src="https://github.com/user-attachments/assets/98f81f48-3e97-4e6b-804b-fb9c52bdb133" />
-<img width="4032" height="3024" alt="20260424_203454" src="https://github.com/user-attachments/assets/cdbb49b4-8497-49bf-9c9d-b3c3394ee49e" />
-<img width="4032" height="3024" alt="20260424_200306" src="https://github.com/user-attachments/assets/efa727a8-7e03-4be8-890a-fd05b30333a7" />
-<img width="4032" height="3024" alt="20260424_183138" src="https://github.com/user-attachments/assets/1894f931-d278-4b29-92be-b35043ebc7cb" />
-<img width="4032" height="3024" alt="20260424_082839" src="https://github.com/user-attachments/assets/292e49ed-19f4-431d-be5d-075fd7495a51" />
-<img width="4032" height="3024" alt="20260424_060540" src="https://github.com/user-attachments/assets/bf4a9af8-7340-48c1-808c-d067c396a385" />
+<img width="448" title="Propellern i utvikt läge." src="https://github.com/user-attachments/assets/98f81f48-3e97-4e6b-804b-fb9c52bdb133" />
+<img width="448" title="Propellern i foldrande läge." src="https://github.com/user-attachments/assets/cdbb49b4-8497-49bf-9c9d-b3c3394ee49e" />
+<img width="448" title="Propellern sett från sidan." src="https://github.com/user-attachments/assets/efa727a8-7e03-4be8-890a-fd05b30333a7" />
+<img width="448" title="Nya och gamla propellern bredvid varandra." src="https://github.com/user-attachments/assets/1894f931-d278-4b29-92be-b35043ebc7cb" />
+<img width="448" title="Navet på axeln, utan mutter." src="https://github.com/user-attachments/assets/bf4a9af8-7340-48c1-808c-d067c396a385" />
+<img width="448" title="Etikett på propellerns kartong." src="https://github.com/user-attachments/assets/292e49ed-19f4-431d-be5d-075fd7495a51" />
 
 ## Montering
 För att montera propellern behövs
