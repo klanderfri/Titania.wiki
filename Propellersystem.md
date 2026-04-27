@@ -63,8 +63,8 @@ Propellern är LH (Left-handed), d.v.s. den driver moturs sett från aktern och 
 <img width="448" title="Propellern sett från sidan." src="https://github.com/user-attachments/assets/efa727a8-7e03-4be8-890a-fd05b30333a7" />
 <img width="448" title="Nya och gamla propellern bredvid varandra." src="https://github.com/user-attachments/assets/1894f931-d278-4b29-92be-b35043ebc7cb" />
 <img width="448" title="Navet på axeln, utan mutter." src="https://github.com/user-attachments/assets/bf4a9af8-7340-48c1-808c-d067c396a385" />
+<img width="448" title="Navet på axeln, med mutter och stoppskruvar." src="https://github.com/user-attachments/assets/aaa00e19-48ab-4e5f-863a-9729e4220917" />
 <img width="448" title="Etikett på propellerns kartong." src="https://github.com/user-attachments/assets/292e49ed-19f4-431d-be5d-075fd7495a51" />
-<img width="4032" height="3024" alt="20260424_062245" src="https://github.com/user-attachments/assets/aaa00e19-48ab-4e5f-863a-9729e4220917" />
 
 ## Montering
 För att montera propellern behövs
