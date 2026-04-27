@@ -56,7 +56,7 @@ Våren 2026 inköptes en begagnad trebladig foldrande Volvo Penta-propeller.
 Monterad har propellern en radie på 22cm (från navets centrum till ytterkant på bladen). Det innebär att avståndet till skrovet behöver vara  
 22+(22×2×0,2)≈31cm.
 
-Propellern är LH (Left-handed), d.v.s. den driver moturs sett från aktern och medurs sett från fören.
+Propellern är LH (Left-handed), d.v.s. den driver moturs sett från aktern och medurs sett från fören.<sup>[6]</sup>
 
 <img width="448" title="Propellern i utvikt läge." src="https://github.com/user-attachments/assets/98f81f48-3e97-4e6b-804b-fb9c52bdb133" />
 <img width="448" title="Propellern i foldrande läge." src="https://github.com/user-attachments/assets/cdbb49b4-8497-49bf-9c9d-b3c3394ee49e" />
@@ -88,7 +88,7 @@ Vid monteringen 2026-04-24 användes följande ändringar mot installationsinstr
 <img width="448" title="Propeller-komponenter." src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
 
 ## Axel
-Propelleraxeln är 25mm i diameter. Vid köp var den 135 cm lång, och för att passa den bättre mot cutless-lagret sågade jag av cirka 8,4cm, vilket efter slipning och avfasning av axelns nya ända gör den till ca 126,5cm lång ände-till-ände, och cirka 117,5cm lång från nav-till-ände. Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
+Propelleraxeln är 25mm i diameter och är ca 126,5cm lång.<sup>[5]</sup> Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
 
 <img width="448" title="Axel-komponenter." src="https://github.com/user-attachments/assets/5b4a767f-21d0-4b55-94a7-455544553cdb" />
 
@@ -111,3 +111,7 @@ Not 2: Till skillnad från gängstigningen 2,0mm som är vanligare för M16-gän
 Not 3: Det vill säga längst hela axel-hålet i navet.
 
 Not 4: Notera att navmuttern är högergängad, dvs lossas moturs precis som vanliga muttrar.
+
+Not 5: Vid köp var den 135 cm lång, och för att passa den bättre mot cutless-lagret behövde den kapas cirka 8,4cm, vilket efter slipning och avfasning av axelns nya ände gör den till ca 126,5cm lång ände-till-ände, och cirka 117,5cm lång från nav-till-ände.
+
+Not 6: Det innebär att backslaget behöver ligga i backväxel för att propellern ska driva framåt.
