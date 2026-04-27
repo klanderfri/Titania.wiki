@@ -83,15 +83,14 @@ Vid monteringen 2026-04-24 användes följande ändringar mot installationsinstr
 
 [Installationsmanual](https://github.com/user-attachments/files/27035229/installation-instructions-folding-props.pdf)
 
-<img width="448" alt="20260424_045938" src="https://github.com/user-attachments/assets/cea8a068-f40b-4ab4-b4a2-9f016a042b83" />  
-<img width="448" alt="20260424_045912" src="https://github.com/user-attachments/assets/ed1f846c-60e1-42be-ae1e-a6750a62d9bb" />  
-
-<img width="448" alt="20260424_003124" src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
+<img width="448" title="Monteringsinstruktioner för propellern." src="https://github.com/user-attachments/assets/ed1f846c-60e1-42be-ae1e-a6750a62d9bb" />  
+<img width="448" title="Monterings-illustrationer och -tabeller för propellern." src="https://github.com/user-attachments/assets/cea8a068-f40b-4ab4-b4a2-9f016a042b83" />  
+<img width="448" title="Propeller-komponenter." src="https://github.com/user-attachments/assets/16c2ad1a-4119-46ab-8e40-f27e81fab367" />
 
 ## Axel
 Propelleraxeln är 25mm i diameter. Vid köp var den 135 cm lång, och för att passa den bättre mot cutless-lagret sågade jag av cirka 8,4cm, vilket efter slipning och avfasning av axelns nya ända gör den till ca 126,5cm lång ände-till-ände, och cirka 117,5cm lång från nav-till-ände. Gängan är 26mm lång (avslipad i toppen<sup>[1]</sup>), M16 med gängstigningen 1,5mm<sup>[2]</sup>. Kilspåret i axeln är 6mm brett, 45mm långt, och 3mm djupt. Den koniska delen mellan huvuddelen av axeln och axelns gänga är ca 5,5cm lång.
 
-<img width="448" alt="20260424_003025" src="https://github.com/user-attachments/assets/5b4a767f-21d0-4b55-94a7-455544553cdb" />
+<img width="448" title="Axel-komponenter." src="https://github.com/user-attachments/assets/5b4a767f-21d0-4b55-94a7-455544553cdb" />
 
 ## Nav
 Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
