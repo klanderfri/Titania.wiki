@@ -95,6 +95,7 @@ Kilspåret i navet är 6mm brett, 60,5mm långt<sup>[3]</sup>, och 3,8mm djupt.
 
 Navet är stämplat 358124.
 
+<img width="4032" height="3024" alt="20260422_230635" src="https://github.com/user-attachments/assets/ed3f774c-a565-4c32-9e21-63d8a7864175" />
 <img width="448" title="Navet på axeln, utan mutter." src="https://github.com/user-attachments/assets/bf4a9af8-7340-48c1-808c-d067c396a385" />
 <img width="448" title="Navet på axeln, med mutter och stoppskruvar." src="https://github.com/user-attachments/assets/aaa00e19-48ab-4e5f-863a-9729e4220917" />
 
