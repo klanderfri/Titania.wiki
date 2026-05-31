@@ -32,3 +32,7 @@ Se även [förstagsmanualen, sida 20-21](https://github.com/klanderfri/Titania/f
 
 ## Nitar i förstaget
 Löpskenan runt förstaget är nitad. Ersättningsnitar ska vara monelnitar 4,8mm * 10,0mm med ett huvud på 9,4mm i diameter. 
+
+## Hålbild för stående rigg
+Röstjärnen har tre hål på varje sida med diametern 13,7mm.
+Röstjärnen för förstaget har två hål med diametern 12,7mm, dvs 1mm trängre än motsvarande för sidostagen.
