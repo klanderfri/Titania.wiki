@@ -117,7 +117,7 @@ För drömmar och planerande
  * [Nordatlanten](https://www.bookharbour.com/admiralty-chart-4011-north-atlantic-ocean-northern-part)
 
 ## Angöringsbelysning
-För att bättre se vid angöring och trång navigation i mörkret kan man installera en kraftig strålkastare i masttoppen. Man skulle du kunna rikta den så att den lyser upp några båtlängder framåt utan att seglet blir upplyst.
+För att bättre se vid angöring och trång navigation i mörkret kan man installera en kraftig strålkastare i masttoppen. Man skulle då kunna rikta den så att den lyser upp några båtlängder framåt utan att seglet blir upplyst.
 
 För att belysningen inte ska bli för snäv behöver man ett spridningsfilter som man sätter mellan strålkastaren och ett klart stenskottsskydd.
 
