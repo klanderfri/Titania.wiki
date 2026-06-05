@@ -115,3 +115,12 @@ För drömmar och planerande
  * [Södra Färöarna](https://www.nautic-center.se/sv-se/shop/faero-islands-southern-part-ba3568)
  * [Västra Island](https://mdnautical.com/c-scotland-adjacent-islands-iceland/8515-british-admiralty-nautical-chart-2733-dyrholaey-to-snaefellsjokull.html)
  * [Nordatlanten](https://www.bookharbour.com/admiralty-chart-4011-north-atlantic-ocean-northern-part)
+
+## Angöringsbelysning
+För att bättre se vid angöring och trång navigation i mörkret kan man installera en kraftig strålkastare i masttoppen. Man skulle du kunna rikta den så att den lyser upp några båtlängder framåt utan att seglet blir upplyst.
+
+För att belysningen inte ska bli för snäv behöver man ett spridningsfilter som man sätter mellan strålkastaren och ett klart stenskottsskydd.
+
+* [Strålkastare - Purelux 770](https://www.valostore.se/sv/produkt/extraljus_purelux_770_white) 
+* [Spridningsfilter - Opti-Sculpt](https://emea.rosco.com/en/product/opti-sculpt) 
+* [Stenskottsskydd - Purelux 770 ](https://www.valostore.se/sv/produkt/stenskottsskydd_purelux_770/HS21355-18074) 
