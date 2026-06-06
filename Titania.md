@@ -32,3 +32,6 @@ Titania har även ägts av Jens Lundh, fram till 2022-05-14 då hon köptes av B
 
 ## Tidigare namn
 Titania har eventuellt hetat Friendship tidigare, vilket visas av en gammal märkning på masten.
+
+<img src="https://github.com/user-attachments/assets/789ec9c0-fcb6-45bf-a25c-a6c9b75c0abb" title="Märkning på masten med tidigare namn." width="448">
+
