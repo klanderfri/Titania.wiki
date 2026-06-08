@@ -4,8 +4,10 @@ Modell: Diva 39 ([Sailguide.com](https://www.sailguide.com/batfakta/diva-39), [F
 Längd: 11,8 meter (39 fot)  
 Masthöjd: ca 17 meter  
 Djupgående: ca 1,8 meter  
+Djupgående, enligt ekolod: 1,4 meter  
 Vikt (vid sjösättning): 5,5 ton  
-SRS: 1,033 ([2026](https://github.com/user-attachments/files/25714164/srs-diva-39.pdf))
+SRS: 1,033 ([2026](https://github.com/user-attachments/files/25714164/srs-diva-39.pdf))  
+Segelnummer: SWE 15
 
 ## Foton av [@klanderfri](https://github.com/klanderfri)
 
