@@ -124,3 +124,6 @@ För att belysningen inte ska bli för snäv behöver man ett spridningsfilter s
 * [Strålkastare - Purelux 770](https://www.valostore.se/sv/produkt/extraljus_purelux_770_white) 
 * [Spridningsfilter - Opti-Sculpt](https://emea.rosco.com/en/product/opti-sculpt) 
 * [Stenskottsskydd - Purelux 770 ](https://www.valostore.se/sv/produkt/stenskottsskydd_purelux_770/HS21355-18074) 
+
+## Ny rattbeklädnad
+[Fyrflätat rep] (https://www.facebook.com/reel/1704958997586973/)
