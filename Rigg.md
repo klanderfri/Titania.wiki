@@ -39,3 +39,7 @@ Röstjärnen har tre hål på varje sida med diametern 13,7mm.
 Röstjärnen för förstaget har två hål med diametern 12,7mm, dvs 1mm trängre än motsvarande för sidostagen. CC är 42mm, och deras underkant är 16mm ovanför bottenplattan. Det aktre hålet har 16mm till aktre delen av röstjärnet, och det främre hålet har 14mm till främre delen av röstjärnet. Materialet är 8mm tjockt, och 42mm högt.
 <img width="448" alt="20260610_172452" src="https://github.com/user-attachments/assets/e3b1135b-a334-428a-a37c-7ea11e1dfb33" />
 <img width="448" alt="20260610_172436" src="https://github.com/user-attachments/assets/96124884-8d86-4c9c-8637-e9d795efb65b" />
+
+Erik har ritat ett beslag i 1.5mm rostfritt stål som går att beställa laserskuret och bockat för att få till tre användbara hål även i fören, så att blocket till den självslående focken kan få ett eget hål.
+<img width="665" height="380" alt="Förstagsbeslag" src="https://github.com/user-attachments/assets/3f685fa0-0551-4946-83b8-e5224917750d" />
+
