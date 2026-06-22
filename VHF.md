@@ -1,0 +1,1 @@
+Titania har en VHF av märket Icom, modell IC-M323. Den har MMSI-nummer **265-805-550** och anropssignal **SG-4289**.
