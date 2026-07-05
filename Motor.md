@@ -38,6 +38,8 @@ Kraftöverföring mellan motor, generator och impellerhus sker med två remmar a
 <img src="https://github.com/klanderfri/Titania/assets/25903995/2168f148-183e-44b2-b4a7-a1f1652f88dd" title="Rem för kraftöverföring mellan motor och generator." width="448">
 <img src="https://github.com/klanderfri/Titania/assets/25903995/866e5f8b-f7d8-4ca7-bbf9-f0d0e1268070" title="Rem för kraftöverföring mellan motor och impellerhus." width="448">
 
+Remmen till impellerhuset gick sönder efter lite drygt tre år. Den sitter också väldigt tight. Frågan är om det är bättre med en [Z17-rem](https://www.remlagret.se/products/z17-swr-kilrem-10x423-li) istället för en Z16?
+
 ## Grovbränslefilter
 Grovbränslefiltret hålls ihop med en skruv av typen 1/4"-20 UNC. Med Volvo Pentas filter behöver skruven vara 89mm lång (udda mått pga konvertering från inch).
 
