@@ -4,5 +4,6 @@ För säkerhet och trivsel ombord på Titania gäller följande:
 * Skepparen bestämmer! Om inte skepparen är där tar Malte och Ingvar alla beslut.
 * Om någonting låter, luktar, känns, eller ser konstigt ut, berätta det för skepparen direkt!
 * Kontrollera varför det kärvar!
+* När vi slår ska KÖKET också vara med!
 * Ingen alkohol innanför västen! Varken när vi seglar eller dagen innan.
 * Den som drunknar får stryk!
