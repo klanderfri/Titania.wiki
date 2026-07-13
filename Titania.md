@@ -1,7 +1,9 @@
 Namn: Titania  
 Tillverkare: Fabola Boats  
 Modell: Diva 39 ([Sailguide.com](https://www.sailguide.com/batfakta/diva-39), [FabolaYachts.se](http://www.fabolayachts.se/fabolayachts/divahistorik))  
-Längd: 11,8 meter (39 fot)  
+Längd (totalt): 11,8 meter (39 fot)  
+Längd (vattenlinjen): 9,4 meter  
+Teoretisk maxfart: 7,45 knop  
 Masthöjd: ca 17 meter  
 Djupgående: ca 1,8 meter  
 Djupgående, enligt ekolod: 1,4 meter  
