@@ -75,5 +75,11 @@ Efter scoutlägret Jamboree26, medan Titania låg i gästhamnen hos Christiansta
 * Mekaniker har gjort en visuell besiktning på motorn och efter intervju med mig bedömt att ingen vidare åtgärd behöver göras på motorn.
 
 ## Underhåll hösten 2026
+Inför gång på Göta kanal har följande underhåll utförts:
+* Motorkuddarnas övre muttrar har efterdragits. Akter-styrbord hade skakat loss helt och låg i hörnet under backslaget.
+* Under motorgång har motorljudet från sittbrunnet låtit gnisslande. Orsak är okänd. Backslaget misstänkt då oljestickan indikerar låg eller tom nivå av olja. Ny olja har fyllts på, och jag upplever att motorljudet låter mindre gnisslande.
+
+Noterat är att någon form av kemikalie läcker ut i kölsvinet. När man kör länspumpen bildas något som liknar en oljefilm bakom aktern på Titania. Läckagekälla okänd.
+
 Efter återkomst till hemmahamn i Linköping utfördes följande underhåll:
 * Fjärrbrytare och enkelt eluttag monterades i teknikrummet ovanför dörren till akterhytten och kopplades till invertern. Således kan invertern startas och användas även när teknikrummet är fullt stuvat.
