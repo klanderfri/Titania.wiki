@@ -73,3 +73,7 @@ Efter scoutlägret Jamboree26, medan Titania låg i gästhamnen hos Christiansta
 * Generatorn har varit losstagen och ivägsänd på kontroll. Den är enligt mekanikerns utsago kontrollmätt och laddar på 14,5 volt, samt har varit isärtagen och rengjord.
 * Skruven som håller generatorn till motorblocket har rätats ut och fått gängorna om-gängade då de var skadade. Det känns som att den fäster generatorn bra. Den kommer dock att behöva bytas vid nästa service då det vid åtskruvning lät som att gängorna gav efter. Byt mot en likadan skruv, alternativt mot en motsvarande gängstång med en mutter fastsvetsad i ena ändan.
 * Mekaniker har gjort en visuell besiktning på motorn och efter intervju med mig bedömt att ingen vidare åtgärd behöver göras på motorn.
+
+## Underhåll hösten 2026
+Efter återkomst till hemmahamn i Linköping utfördes följande underhåll:
+* Fjärrbrytare och enkelt eluttag monterades i teknikrummet ovanför dörren till akterhytten och kopplades till invertern. Således kan invertern startas och användas även när teknikrummet är fullt stuvat.
