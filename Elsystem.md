@@ -8,6 +8,18 @@ Tänk på att Litium-batterier, till skillnad från konventionella batterier, IN
 
 ### Dosor
 
+| Grupp | Benämning         | 
+| ----- | ----------------- | 
+| 1xx   | Förhytten         | 
+| 2xx   | Salongen          | 
+| 3xx   | Navigationsbordet | 
+| 4xx   | Pentryt           | 
+| 5xx   | Motorrummet       | 
+| 6xx   | Akterhytten       | 
+| 7xx   | Toaletten         | 
+| 8xx   | Teknikrummet      | 
+| 9xx   | Akterstuven       | 
+
 #### Dosa 101
 Plats: Stora stuvfacket i för-hytten.  
 
