@@ -1,12 +1,4 @@
-## 12V (båtel)
-Båtelsystemet ligger på 12V med två litium-batterier, på vardera 60Ah, i grunden.
-
-### Laddning
-Batteribankens laddning kan hjälpligt utläsas utifrån dess spänning med hjälp av tabellen nedan.  
-Tänk på att Litium-batterier, till skillnad från konventionella batterier, INTE har en rät linje.  
-![LiFePO4-battery-charge-table](https://github.com/user-attachments/assets/84e4707f-3079-4165-978d-bb819dce99b6)
-
-### Dosor
+## Dosor
 
 | Grupp | Benämning         | 
 | ----- | ----------------- | 
@@ -20,8 +12,9 @@ Tänk på att Litium-batterier, till skillnad från konventionella batterier, IN
 | 8xx   | Teknikrummet      | 
 | 9xx   | Akterstuven       | 
 
-#### Dosa 101
+### Dosa 101
 Plats: Stora stuvfacket i för-hytten.  
+System: 12v  
 
 | Kabel   | Ledare   | Kommer från | Benämning     |
 | ------- | -------- | ----------- | ------------- |
@@ -30,13 +23,22 @@ Plats: Stora stuvfacket i för-hytten.
 | "       | Svart    | "           | LAN MOTOR     |
 | "       | Gul/Grön | "           | Batteri-minus |
 
-#### Dosa 801
-Plats: Babordsväggen i teknikrummet, bredvid router, autopilot, och el-uttag.
+### Dosa 801
+Plats: Babordsväggen i teknikrummet, bredvid router, autopilot, och el-uttag.  
+System: 12v  
 
 | Kabel   | Ledare   | Kommer från            | Benämning |
 | ------- | -------- | ---------------------- | --------- |
 | N/A     | Röd      | Brytarpanel            | BEL AKTER |
 | N/A     | Svart    | Batteriernas minus-pol |           |
+
+## 12V (båtel)
+Båtelsystemet ligger på 12V med två litium-batterier, på vardera 60Ah, i grunden.
+
+### Laddning
+Batteribankens laddning kan hjälpligt utläsas utifrån dess spänning med hjälp av tabellen nedan.  
+Tänk på att Litium-batterier, till skillnad från konventionella batterier, INTE har en rät linje.  
+![LiFePO4-battery-charge-table](https://github.com/user-attachments/assets/84e4707f-3079-4165-978d-bb819dce99b6)
 
 ### Säkringar
 Det finns säkringar placerade på flera ställen i båten.
