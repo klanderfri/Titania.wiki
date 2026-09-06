@@ -18,6 +18,16 @@ Plats: Stora stuvfacket i för-hytten.
 | "       | Svart    | "           | LAN MOTOR     |
 | "       | Gul/Grön | "           | Batteri-minus |
 
+### Säkringar
+
+#### Säkringspanelen vid batteriboxen
+
+|                          |                          |
+| ------------------------ | ------------------------ |
+| 3A, USB-uttag styrpulpet | 1A, Teltonika-router     |
+| 5A, Kylvattenpump        | 25A, Solenoid startmotor |
+| 3A, Batteri-shunt        | 5A, Länspump             |
+
 ## 230V (landström)
 Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel som är dragen längst taklisten på styrbords sida. Elskåpet sitter på skottet längst akterut i akterpiken. Till elskåpet är följande komponenter inkopplade:
 * Batteriladdare (akterpiken)
