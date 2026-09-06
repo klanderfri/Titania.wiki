@@ -30,6 +30,14 @@ Plats: Stora stuvfacket i för-hytten.
 | "       | Svart    | "           | LAN MOTOR     |
 | "       | Gul/Grön | "           | Batteri-minus |
 
+#### Dosa 801
+Plats: Babordsväggen i teknikrummet, bredvid router, autopilot, och el-uttag.
+
+| Kabel   | Ledare   | Kommer från            | Benämning |
+| ------- | -------- | ---------------------- | --------- |
+| N/A     | Röd      | Brytarpanel            | BEL AKTER |
+| N/A     | Svart    | Batteriernas minus-pol |           |
+
 ### Säkringar
 Det finns säkringar placerade på flera ställen i båten.
 
