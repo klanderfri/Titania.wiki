@@ -1,10 +1,22 @@
 ## 12V (båtel)
 Båtelsystemet ligger på 12V med två litium-batterier, på vardera 60Ah, i grunden.
 
-### Laddning ###
+### Laddning
 Batteribankens laddning kan hjälpligt utläsas utifrån dess spänning med hjälp av tabellen nedan.  
 Tänk på att Litium-batterier, till skillnad från konventionella batterier, INTE har en rät linje.  
 ![LiFePO4-battery-charge-table](https://github.com/user-attachments/assets/84e4707f-3079-4165-978d-bb819dce99b6)
+
+### Dosor
+
+#### Dosa 101
+Plats: Stora stuvfacket i för-hytten.  
+
+| Kabel   | Ledare   | Kommer från | Benämning     |
+| ------- | -------- | ----------- | ------------- |
+| Magenta | Vit      | Brytarpanel | BEL DÄCK      |
+| "       | Brun     | "           | BEL FÖR       |
+| "       | Svart    | "           | LAN MOTOR     |
+| "       | Gul/Grön | "           | Batteri-minus |
 
 ## 230V (landström)
 Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel som är dragen längst taklisten på styrbords sida. Elskåpet sitter på skottet längst akterut i akterpiken. Till elskåpet är följande komponenter inkopplade:
