@@ -32,6 +32,11 @@ System: 12v
 | N/A     | Röd      | Brytarpanel            | BEL AKTER |
 | N/A     | Svart    | Batteriernas minus-pol |           |
 
+Dosan fördelar ström ut till 5 olika lampor akter om nedgången, det vill säga i
+* Toaletten
+* Teknikrummet
+* Akterhytten
+
 ## 12V (båtel)
 Båtelsystemet ligger på 12V med två litium-batterier, på vardera 60Ah, i grunden.
 
