@@ -23,6 +23,30 @@ System: 12v
 | "       | Svart    | "           | LAN MOTOR     |
 | "       | Gul/Grön | "           | Batteri-minus |
 
+### Dosa 601
+Plats: Främre skottet under sängen i akterhytten.  
+System: 12v  
+
+| Kabel   | Ledare   | Kommer från            | Benämning |
+| ------- | -------- | ---------------------- | --------- |
+| N/A     | Vit      | Brytarpanel            | BEL AKTER |
+| "       | Grön/Gul | Batteriernas minus-pol |           |
+
+Dosan matar ström vidare till dosa 602.
+
+Parallellkopplad med dosa 801.
+
+### Dosa 602
+Plats: Aktre skottet i garderoben i akterhytten.  
+System: 12v  
+
+| Kabel   | Ledare   | Kommer från | 
+| ------- | -------- | ----------- | 
+| N/A     | Röd      | Dosa 601    | 
+| "       | Svart    | "           | 
+
+Dosan matar ström till taklampan och babords lampa i akterhytten.
+
 ### Dosa 801
 Plats: Babordsväggen i teknikrummet, bredvid router, autopilot, och el-uttag.  
 System: 12v  
@@ -32,10 +56,12 @@ System: 12v
 | N/A     | Röd      | Brytarpanel            | BEL AKTER |
 | N/A     | Svart    | Batteriernas minus-pol |           |
 
-Dosan fördelar ström ut till 5 olika lampor akter om nedgången, det vill säga i
-* Toaletten
-* Teknikrummet
-* Akterhytten
+Dosan fördelar ström ut till 4 olika lampor akter om nedgången, det vill säga i
+* Toaletten (taket)
+* Teknikrummet (väggen)
+* Akterhytten (2st på styrbordsskottet)
+
+Parallellkopplad med dosa 601.
 
 ## 12V (båtel)
 Båtelsystemet ligger på 12V med två litium-batterier, på vardera 60Ah, i grunden.
