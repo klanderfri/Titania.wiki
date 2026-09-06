@@ -23,6 +23,18 @@ System: 12v
 | "       | Svart    | "           | LAN MOTOR     |
 | "       | Gul/Grön | "           | Batteri-minus |
 
+### Dosa 102
+Plats: Styrbordsgarderoben i förhytten.  
+System: 230v  
+Matas från säkringen "Förhytt" i elcentralen.  
+Matar el till uttagen i gruppen.  
+
+### Dosa 103
+Plats: Styrbordsgarderoben i förhytten.  
+System: 12v  
+Matas från dosa 101 (för belysning i fören) och från dosa 201 (för belysning i salong).  
+Matar ström till lampan i förhyttens styrbordsgarderob och till salongens styrbordslampa förut.  
+
 ### Dosa 201
 Plats: Främre struvfacket under soffan på styrbords sida.
 
