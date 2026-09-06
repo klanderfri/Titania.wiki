@@ -72,20 +72,22 @@ Typ: Flatsäkring MINI, 10A.
 Typ: Rund glas-säkring.
 
 ## 230V (landström)
-Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel som är dragen längst taklisten på styrbords sida. Elskåpet sitter på skottet längst akterut i akterpiken. Till elskåpet är följande komponenter inkopplade:
+Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel (3G2,5) som är dragen längst taklisten på styrbords sida. Elcentralen sitter på skottet längst akterut i teknikrummet. Systemet är avsäkrat dels med jordfelsbrytare, dels med två C16-säkringar (1 på fas, 1 på nolla). Varje undergrupp är avsäkrade med varsin C10-säkring. Beroende på båtens placering är jordplinten antingen kopplad till jord via landströmsintaget eller via propelleraxeln (växlas med brytare i elcentralen).
+
+Till elcentralen är följande grupper inkopplade:
 * Batteriladdare (akterpiken)
 * Eluttag (se tabell nedan)
 
-Grupp | Antal | Platser | Notering 
---- | --- | --- | --- 
-Akterpiken | 1 uttag | akter om dörren in till akterhytten | 
-Sittbrunnen | 1 uttag | på styrbordssätets framkant | har endast 1 faktiskt uttag
-Akterhytten | 3 uttag | vid huvudändan, bedvid dörren, på garderoben | 
-Pentry | 2 uttag | på väggen bakom nedgången, på aktre skottet | 
-Navbordet | 1 uttag | på aktre skottet | ihopkopplat med uttaget på toaletten 
-Toaletten | 1 uttag | på främre skottet | ihopkopplat med uttaget på navbordet 
-Salongen | 2 uttag | ett på vardera sida på främre skottet | ihopkopplade med uttagen i förhytten 
-Förhytten | 2 uttag | ett på vardera garderob | ihopkopplade med uttagen i salongen 
+| Grupp        | Säkring   | Antal   | Platser                                      | Notering                             | 
+| ------------ | --------- | ------- | -------------------------------------------- | ------------------------------------ | 
+| Teknikrummet | Sjöpik    | 1 uttag | akter om dörren in till akterhytten          |                                      | 
+| Sittbrunnen  | Sittbrunn | 1 uttag | på styrbordssätets framkant                  | har endast 1 faktiskt uttag          | 
+| Akterhytten  | Akterhytt | 3 uttag | vid huvudändan, bedvid dörren, på garderoben |                                      | 
+| Pentry       | Pentry    | 2 uttag | på väggen bakom nedgången, på aktre skottet  |                                      | 
+| Navbordet    | Navbord   | 1 uttag | på aktre skottet                             | ihopkopplat med uttaget på toaletten | 
+| Toaletten    | Navbord   | 1 uttag | på främre skottet                            | ihopkopplat med uttaget på navbordet | 
+| Salongen     | Förhytt   | 2 uttag | ett på vardera sida på främre skottet        | ihopkopplade med uttagen i förhytten | 
+| Förhytten    | Förhytt   | 2 uttag | ett på vardera garderob                      | ihopkopplade med uttagen i salongen  | 
 
 ### Intag
 Landströmen kan i dagsläget bara matas från uttaget i fören.<br />
