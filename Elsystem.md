@@ -23,6 +23,15 @@ System: 12v
 | "       | Svart    | "           | LAN MOTOR     |
 | "       | Gul/Grön | "           | Batteri-minus |
 
+### Dosa 201
+Plats: Främre struvfacket under soffan på styrbords sida.
+
+| Kabel   | Ledare   | Kommer från | Benämning     |
+| ------- | -------- | ----------- | ------------- |
+| Blå     | Brun     | Brytarpanel | BEL SALONG    |
+| "       | Blå      | "           | SOLCELL       |
+| "       | Gul/Grön | "           | Batteri-minus |
+
 ### Dosa 601
 Plats: Främre skottet under sängen i akterhytten.  
 System: 12v  
@@ -79,6 +88,9 @@ Typ: 12v automatsäkringar.
 
 #### Säkringsboxen vid batterierna
 Typ: Bladsäkringar MIDI.
+
+#### Bakom stereon vid navigationsbordet.
+Typ: Rund glas-säkring, 10A, säkrar av matningen till VHF:en utöver 5A-automatsäkringen som VHF:en delar med stereon i brytarpanelen.
 
 |                          |                          | 
 | ------------------------ | ------------------------ | 
