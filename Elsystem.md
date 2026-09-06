@@ -19,14 +19,35 @@ Plats: Stora stuvfacket i för-hytten.
 | "       | Gul/Grön | "           | Batteri-minus |
 
 ### Säkringar
+Det finns säkringar placerade på flera ställen i båten.
 
-#### Säkringspanelen vid batteriboxen
+#### Brytarpanelen vid navigationsbordet
+Typ: 12v automatsäkringar.
 
-|                          |                          |
-| ------------------------ | ------------------------ |
-| 3A, USB-uttag styrpulpet | 1A, Teltonika-router     |
-| 5A, Kylvattenpump        | 25A, Solenoid startmotor |
-| 3A, Batteri-shunt        | 5A, Länspump             |
+#### Säkringsboxen vid batterierna
+Typ: Bladsäkringar MIDI.
+
+|                          |                          | 
+| ------------------------ | ------------------------ | 
+| 3A, USB-uttag styrpulpet | 1A, Teltonika-router     | 
+| 5A, Kylvattenpump        | 25A, Solenoid startmotor | 
+| 3A, Batteri-shunt        | 5A, Länspump             | 
+
+#### Säkringspanelen vid batterierna
+Typ: ANL-säkringar.
+
+|                                    | 
+| ---------------------------------- | 
+| &lt;tom&gt;                        | 
+| &lt;tom&gt;                        | 
+| 50A, Inverter                      | 
+| 300A, Huvudsäkring för batterierna | 
+
+#### Inuti autopilotens huvudenhet i teknikrummet
+Typ: Flatsäkring MINI, 10A.
+
+#### I strömförsörjningskabeln till NMEA-nätverket vid batterierna
+Typ: Rund glas-säkring.
 
 ## 230V (landström)
 Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel som är dragen längst taklisten på styrbords sida. Elskåpet sitter på skottet längst akterut i akterpiken. Till elskåpet är följande komponenter inkopplade:
