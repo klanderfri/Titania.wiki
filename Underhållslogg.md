@@ -83,3 +83,9 @@ Noterat är att någon form av kemikalie läcker ut i kölsvinet. När man kör 
 
 Efter återkomst till hemmahamn i Linköping utfördes följande underhåll:
 * Fjärrbrytare och enkelt eluttag monterades i teknikrummet ovanför dörren till akterhytten och kopplades till invertern. Således kan invertern startas och användas även när teknikrummet är fullt stuvat.
+* Följande gasolslangar har bytts till nya tillverkade 2026
+  * Regulator till läcktestare
+  * Läcktestare till kopparledning
+  * Kopparledning till spis
+* Anslutningen till spisen har fått ny nippel och krympmutter. Regelbunden testning av läcka behövs göras där den närmaste framtiden. Vid eventuell läcka behöver kopplingen efterdras.
+* Ytterligare en PC5-gasolflaska har inköpts. Titania har nu 3 st.
