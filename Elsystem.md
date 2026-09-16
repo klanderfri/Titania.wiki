@@ -119,11 +119,12 @@ Typ: ANL-säkringar.
 
 
 #### Aparater med egna säkringar
-| Apparat      | Kapacitet | Typ               | Plats                                                          | 
-| ------------ | --------- | ----------------- | -------------------------------------------------------------- | 
-| VHF          | 10A       | Rund glas-säkring | Bakom stereon vid navigationsbordet.                           | 
-| Autopilot    | 10A       | Flatsäkring MINI  | Inuti autopilotens huvudenhet i teknikrummet.                  | 
-| NMEA-nätverk |           | Rund glas-säkring | I strömförsörjningskabeln till NMEA-nätverket vid batterierna. | 
+| Apparat        | Kapacitet | Typ               | Plats                                                          | 
+| -------------- | --------- | ----------------- | -------------------------------------------------------------- | 
+| VHF            | 10A       | Rund glas-säkring | Bakom stereon vid navigationsbordet.                           | 
+| Autopilot      | 10A       | Flatsäkring MINI  | Inuti autopilotens huvudenhet i teknikrummet.                  | 
+| NMEA-nätverk   |           | Rund glas-säkring | I strömförsörjningskabeln till NMEA-nätverket vid batterierna. | 
+| MPPT-regulator | 20A       | Flatsäkring MIDI  | I främre stuvfacket under soffan på styrbords sida i salongen. | 
 
 ## 230V (landström)
 Titania har landströmsintag i fören. Intaget är sammankopplat med elskåpet via en huvudkabel (3G2,5) som är dragen längst taklisten på styrbords sida. Elcentralen sitter på skottet längst akterut i teknikrummet. Systemet är avsäkrat dels med jordfelsbrytare, dels med två C16-säkringar (1 på fas, 1 på nolla). Varje undergrupp är avsäkrade med varsin C10-säkring. Beroende på båtens placering är jordplinten antingen kopplad till jord via landströmsintaget eller via propelleraxeln (växlas med brytare i elcentralen).
