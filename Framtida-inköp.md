@@ -130,3 +130,10 @@ För att belysningen inte ska bli för snäv behöver man ett spridningsfilter s
 
 ## Intern belysning
 För att göra båtens interna utrymmen ljusare skulle man kunna installera ljus-LED-lister ovanför pentryt, [aluminiumprofil med diffust ljus](https://www.bauhaus.se/aluminiumprofil-direct-signs-led-slim-2m-svart), och längst taket längst in mot skrovet vid sofforna i salongen, [aluminiumprofil med 45° vinkel riktad mot väggen](https://www.bauhaus.se/aluminiumprofil-direct-signs-led-45-svart-1m). Dessa kan sedan monteras tillsammans med en [varmvit LED-slinga](https://ledmegastore.se/enfargad-cob-led-strips-12v/29711-5m-10w-m-freecut-cob-varmvit-led-strip-12v-dc-inget-klippavstand.html).
+
+## Övervintring i vattnet
+För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet.
+* 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm)
+* 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad)
+
+Längen slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter.
