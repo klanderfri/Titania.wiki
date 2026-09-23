@@ -135,5 +135,21 @@ För att göra båtens interna utrymmen ljusare skulle man kunna installera ljus
 För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet.
 * 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm)
 * 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad)
+* 2 st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm)
+* Matarslang mellan pumpar och luftningsslinga.
 
-Längen slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter.
+Längen slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter. Därefter behöver båda ändarna kopplas ihop med en T-koppling till en slinga. Den kvarvarande kopplingen kan sedan med slang anslutas till pumparna. Pumparna i sin tur behöver kopplas ihop med ytterligare en T-koppling så att båda matar matarslangen.
+
+```mermaid
+flowchart LR
+    P1[Pump A]
+    P2[Pump B]
+    T1[T-koppling]
+    T2[T-koppling]
+    L((Perforerad slang kring båt))
+    P1 -->T1
+    P2 -->T1
+    T1 -->|Matarslang| T2
+    T2 --> L
+    T2 --> L
+```
