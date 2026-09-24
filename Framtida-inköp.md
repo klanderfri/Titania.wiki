@@ -135,12 +135,16 @@ För att göra båtens interna utrymmen ljusare skulle man kunna installera ljus
 För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet. 
 * 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad) y⌀19mm
 * X meter [tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm för matning mellan pumpar och luftningsslinga.
-* 1 st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-20-mm) y⌀20mm
-* 1st [reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan matarslang och luftningsslinga
 * 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm) i⌀13mm.
-* 1 st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm) y⌀13mm
+* [Reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan matarslang och luftningsslinga
+* [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-20-mm) y⌀20mm
+* [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm) y⌀13mm
+* [Slangklämmor](https://www.biltema.se/bil---mc/bilreservdelar/kylsystem/slangklammor/slangklamma-rostfri-19-24-mm-2-st-2000058946)
 
 Längden slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter. Därefter behöver båda ändarna kopplas ihop med en T-koppling till en slinga. Den kvarvarande kopplingen kan sedan med slang anslutas till pumparna. Pumparna i sin tur behöver kopplas ihop med ytterligare en T-koppling så att båda matar matarslangen.
+
+### Kopplingsschema för pumpar LÅNGT IFRÅN luftningsslingan
+I den här konfigurationen har man en tryckslang som separerar pumpar från luftningsslingan. Man kan därmed placera pumparna på godtyckligt avstånd till båten.
 
 ```mermaid
 flowchart LR
@@ -156,4 +160,21 @@ flowchart LR
     R -->|"Perforerad luftslang<br>i⌀13mm"| T2
     T2 --> L
     T2 --> L
+```
+
+### Kopplingsschema för pumpar NÄRA luftningsslingan
+I den här konfigurationen behöver luftningsslingan korsa sig själv under vattnet. Detta bår man kunna åstakomma genom att sätta en pump på styrbords sida i aktern, dra slangen under aktern till babordssidan, runt hela båten, och slutligen upp till den andra pumpen som man sätter på barbordssidan.
+
+```mermaid
+flowchart LR
+    P1[Pump A]
+    P2[Pump B]
+    R1["Reduceringskoppling<br>y⌀19->13mm"]
+    R2["Reduceringskoppling<br>y⌀19->13mm"]
+    L((Perforerad slang<br>kring båt))
+
+    P1 -->|"Tryckslang<br>i⌀19mm"| R1
+    P2 -->|"Tryckslang<br>i⌀19mm"| R2
+    R1 --> L
+    R2 --> L
 ```
