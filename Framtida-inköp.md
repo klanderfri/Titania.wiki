@@ -132,19 +132,20 @@ För att belysningen inte ska bli för snäv behöver man ett spridningsfilter s
 För att göra båtens interna utrymmen ljusare skulle man kunna installera ljus-LED-lister ovanför pentryt, [aluminiumprofil med diffust ljus](https://www.bauhaus.se/aluminiumprofil-direct-signs-led-slim-2m-svart), och längst taket längst in mot skrovet vid sofforna i salongen, [aluminiumprofil med 45° vinkel riktad mot väggen](https://www.bauhaus.se/aluminiumprofil-direct-signs-led-45-svart-1m). Dessa kan sedan monteras tillsammans med en [varmvit LED-slinga](https://ledmegastore.se/enfargad-cob-led-strips-12v/29711-5m-10w-m-freecut-cob-varmvit-led-strip-12v-dc-inget-klippavstand.html).
 
 ## Övervintring i vattnet
-För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet. 
+För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet. I sin grund behövs
 * 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad) y⌀19mm
 * 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm) i⌀13mm.
-* [Tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm för matning mellan pumpar och luftningsslinga.
-* [Reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan tryckslang och luftningsslinga
-* [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-20-mm) y⌀20mm
-* [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm) y⌀13mm
-* [Slangklämmor](https://www.biltema.se/bil---mc/bilreservdelar/kylsystem/slangklammor/slangklamma-rostfri-19-24-mm-2-st-2000058946) i⌀19-24mm
 
 Längden slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter. Därefter behöver båda ändarna kopplas ihop med en T-koppling till en slinga. Den kvarvarande kopplingen kan sedan med slang anslutas till pumparna. Pumparna i sin tur behöver kopplas ihop med ytterligare en T-koppling så att båda matar matarslangen.
 
 ### Kopplingsschema för pumpar LÅNGT IFRÅN luftningsslingan
-I den här konfigurationen har man en tryckslang som separerar pumpar från luftningsslingan. Man kan därmed placera pumparna på godtyckligt avstånd till båten.
+I den här konfigurationen har man en tryckslang som separerar pumpar från luftningsslingan. Man kan därmed placera pumparna på godtyckligt avstånd till båten. Här behövs även
+
+* [Tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm lång nog för matning mellan pumpar och luftningsslinga.
+* 1st [Reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan tryckslang och luftningsslinga
+* 1st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-20-mm) y⌀20mm
+* 1st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm) y⌀13mm
+* 10st [Slangklämmor](https://www.biltema.se/bil---mc/bilreservdelar/kylsystem/slangklammor/slangklamma-rostfri-19-24-mm-2-st-2000058946) i⌀19-24mm
 
 ```mermaid
 flowchart LR
@@ -163,7 +164,11 @@ flowchart LR
 ```
 
 ### Kopplingsschema för pumpar NÄRA luftningsslingan
-I den här konfigurationen behöver luftningsslingan korsa sig själv under vattnet. Detta bår man kunna åstakomma genom att sätta en pump på styrbords sida i aktern, dra slangen under aktern till babordssidan, runt hela båten, och slutligen upp till den andra pumpen som man sätter på barbordssidan.
+I den här konfigurationen behöver luftningsslingan korsa sig själv under vattnet. Detta bår man kunna åstakomma genom att sätta en pump på styrbords sida i aktern, dra slangen under aktern till babordssidan, runt hela båten, och slutligen upp till den andra pumpen som man sätter på barbordssidan. Här behövs även
+
+* [Tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm lång nog för att nå från däck till luftningsslingan under vattnet.
+* 2st [Reduceringskopplingar](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan tryckslang och luftningsslinga
+* 6st [Slangklämmor](https://www.biltema.se/bil---mc/bilreservdelar/kylsystem/slangklammor/slangklamma-rostfri-19-24-mm-2-st-2000058946) i⌀19-24mm
 
 ```mermaid
 flowchart LR
