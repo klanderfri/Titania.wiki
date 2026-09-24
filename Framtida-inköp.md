@@ -134,12 +134,12 @@ För att göra båtens interna utrymmen ljusare skulle man kunna installera ljus
 ## Övervintring i vattnet
 För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet. 
 * 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad) y⌀19mm
-* X meter [tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm för matning mellan pumpar och luftningsslinga.
 * 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm) i⌀13mm.
-* [Reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan matarslang och luftningsslinga
+* [Tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm för matning mellan pumpar och luftningsslinga.
+* [Reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan tryckslang och luftningsslinga
 * [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-20-mm) y⌀20mm
 * [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm) y⌀13mm
-* [Slangklämmor](https://www.biltema.se/bil---mc/bilreservdelar/kylsystem/slangklammor/slangklamma-rostfri-19-24-mm-2-st-2000058946)
+* [Slangklämmor](https://www.biltema.se/bil---mc/bilreservdelar/kylsystem/slangklammor/slangklamma-rostfri-19-24-mm-2-st-2000058946) i⌀19-24mm
 
 Längden slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter. Därefter behöver båda ändarna kopplas ihop med en T-koppling till en slinga. Den kvarvarande kopplingen kan sedan med slang anslutas till pumparna. Pumparna i sin tur behöver kopplas ihop med ytterligare en T-koppling så att båda matar matarslangen.
 
