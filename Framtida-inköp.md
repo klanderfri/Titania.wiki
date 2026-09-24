@@ -132,24 +132,28 @@ För att belysningen inte ska bli för snäv behöver man ett spridningsfilter s
 För att göra båtens interna utrymmen ljusare skulle man kunna installera ljus-LED-lister ovanför pentryt, [aluminiumprofil med diffust ljus](https://www.bauhaus.se/aluminiumprofil-direct-signs-led-slim-2m-svart), och längst taket längst in mot skrovet vid sofforna i salongen, [aluminiumprofil med 45° vinkel riktad mot väggen](https://www.bauhaus.se/aluminiumprofil-direct-signs-led-45-svart-1m). Dessa kan sedan monteras tillsammans med en [varmvit LED-slinga](https://ledmegastore.se/enfargad-cob-led-strips-12v/29711-5m-10w-m-freecut-cob-varmvit-led-strip-12v-dc-inget-klippavstand.html).
 
 ## Övervintring i vattnet
-För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet.
-* 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm)
-* 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad)
-* 2 st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm)
-* Matarslang mellan pumpar och luftningsslinga.
+För att slippa masta av och på varje år skulle ett alternativ kunna vara att låta Titania ligga kvar i vattnet över vintern. För att kunna göra det behövs ett kit som håller vattnet öppet runt skrovet. 
+* 2 st [väderskyddade luftpumpar](https://www.dammbutiken.se/luftpump-hap-200-vaderskyddad) y⌀19mm
+* X meter [tryckslang](https://www.dammbutiken.se/svart-kraftig-19mm-slang) i⌀19mm för matning mellan pumpar och luftningsslinga.
+* 1 st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-20-mm) y⌀20mm
+* 1st [reduceringskoppling](https://www.dammbutiken.se/slangkoppling-reducering-19-13mm) y⌀19-13mm mellan matarslang och luftningsslinga
+* 21 meter [perforerad luftslang](https://www.dammbutiken.se/sjunkande-perforerad-luftslang-13-20mm) i⌀13mm.
+* 1 st [T-slangkoppling](https://www.dammbutiken.se/slangkoppling-t-13-mm) y⌀13mm
 
-Längen slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter. Därefter behöver båda ändarna kopplas ihop med en T-koppling till en slinga. Den kvarvarande kopplingen kan sedan med slang anslutas till pumparna. Pumparna i sin tur behöver kopplas ihop med ytterligare en T-koppling så att båda matar matarslangen.
+Längden slang kan beräknas utifrån att Titanias vattenlinje är 9,4 meter och att slangen behöver ligga ut en bit från skrovet. Således 9,4 * 2 + 2 = 20,8 ≈ 21 meter. Därefter behöver båda ändarna kopplas ihop med en T-koppling till en slinga. Den kvarvarande kopplingen kan sedan med slang anslutas till pumparna. Pumparna i sin tur behöver kopplas ihop med ytterligare en T-koppling så att båda matar matarslangen.
 
 ```mermaid
 flowchart LR
     P1[Pump A]
     P2[Pump B]
-    T1[T-koppling]
-    T2[T-koppling]
-    L((Perforerad slang kring båt))
-    P1 -->T1
-    P2 -->T1
-    T1 -->|Matarslang| T2
+    R["Reduceringskoppling<br>y⌀19->13mm"]
+    T1["T-koppling<br>y⌀20mm"]
+    T2["T-koppling<br>y⌀13mm"]
+    L((Perforerad slang<br>kring båt))
+    P1 -->|"Tryckslang<br>i⌀19mm"| T1
+    P2 -->|"Tryckslang<br>i⌀19mm"| T1
+    T1 -->|"Tryckslang<br>i⌀19mm"| R
+    R -->|"Perforerad luftslang<br>i⌀13mm"| T2
     T2 --> L
     T2 --> L
 ```
