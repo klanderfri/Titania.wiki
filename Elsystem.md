@@ -149,3 +149,13 @@ Landströmen kan i dagsläget bara matas från uttaget i fören.<br />
 <img src="https://user-images.githubusercontent.com/25903995/235706112-406f35ce-1f95-40b0-9986-a771a2c88e44.jpg" title="Intag för landström." width="448">
 
 I framtiden är tanken att landströmen enkelt ska kunna kopplas om till invertern som drivs från batterierna.
+
+### Överspänningsskydd
+I elcentralen finns ett överspänningsskydd installerat (efter huvudsäkringarna och jordfelsbrytare, före säkringarna för förbrukare). Spänningsmätaren är en [Novatek RN-119](https://novatek-electro.com/media/brander_product_attachmentscustom/r/n/rn-118-119_en_.pdf) med följande inställningar:
+
+SU_ = 205v
+SU- = 250v
+ton = 300s
+typ = <both upper and lower limit>
+
+Mätaren triggar en kontaktor [Iskra IKA225-20]().
