@@ -183,3 +183,5 @@ flowchart LR
     R1 --> L
     R2 --> L
 ```
+## Elmätare
+För att stilla nyfikenheten kring hur mycket landström Titania drar kan man köpa in en [elmätare 1-fas Carlo Gavazzi EM111-S1 Modbus MID](https://www.energibutiken.se/sv/elmatare/486-elmatare-1-fas-carlo-gavazzi-em111-s1-modbus-EM111DINAV81XS1PFB-8030956069440.html). Dess RS485 Modbus-port kan sedan kopplas in till ett Victron-nätverk via en Victron Cerbo. Enligt ChatGPT behöver man då en [USB-to-RS485 adapter](https://www.moory.se/p/victron-rs485-to-usb-interface-5m/).
